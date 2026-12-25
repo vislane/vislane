@@ -1,0 +1,63 @@
+{
+ "run": "apu-dense-llavanext_7b",
+ "model": "llavanext_7b",
+ "benchmarks": {
+  "gqa": {
+   "benchmark": "gqa",
+   "questions": 12578,
+   "accuracy": 64.32660200349817
+  },
+  "mmbench": {
+   "benchmark": "mmbench",
+   "questions": 4329,
+   "accuracy": 68.47079037800687,
+   "per_row": 76.34557634557635
+  },
+  "mme": {
+   "benchmark": "mme",
+   "questions": 2374,
+   "accuracy": 80.2021903959562,
+   "cognition": 319.64285714285717,
+   "perception": 1514.3405362144858,
+   "total": 1833.983393357343
+  },
+  "pope": {
+   "benchmark": "pope",
+   "questions": 9000,
+   "accuracy": 87.72222222222223,
+   "f1": 86.5424430641822
+  },
+  "scienceqa": {
+   "benchmark": "scienceqa",
+   "questions": 2017,
+   "accuracy": 70.10411502231037
+  },
+  "textvqa": {
+   "benchmark": "textvqa",
+   "questions": 5000,
+   "accuracy": 61.352
+  }
+ },
+ "latency": {
+  "AMD Radeon Graphics": {
+   "1": {
+    "image_tokens": 2046.0,
+    "text_tokens": 59.0,
+    "first_token_ms": 138.16250348463655,
+    "prefill_ms": 122.853893233696,
+    "encoder_ms": 14.535078516928479,
+    "decode_ms": 17.906983295688406,
+    "peak_gb": 17.232544256
+   },
+   "8": {
+    "image_tokens": 2046.0,
+    "text_tokens": 59.0,
+    "first_token_ms": 889.2741007439326,
+    "prefill_ms": 795.5463285034057,
+    "encoder_ms": 90.52611951483414,
+    "decode_ms": 33.76275399932638,
+    "peak_gb": 39.3821952
+   }
+  }
+ }
+}

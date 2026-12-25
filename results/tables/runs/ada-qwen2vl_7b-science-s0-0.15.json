@@ -1,0 +1,1260 @@
+{
+ "run": "ada-qwen2vl_7b-science-s0-0.15",
+ "model": "qwen2vl_7b",
+ "benchmarks": {
+  "SEEDBench_IMG": {
+   "benchmark": "SEEDBench_IMG",
+   "questions": 14232,
+   "accuracy": 74.83136593591905,
+   "unmatched": 29,
+   "same": 92.68549747048904,
+   "lost": 529,
+   "won": 320,
+   "p": 7.266324605864314e-13
+  },
+  "ScienceQA_TEST": {
+   "benchmark": "ScienceQA_TEST",
+   "questions": 2017,
+   "accuracy": 84.97768963807636,
+   "unmatched": 4,
+   "same": 95.68666336142786,
+   "lost": 31,
+   "won": 21,
+   "p": 0.21160856876152112
+  }
+ },
+ "calib": "out/calib/qwen2vl_7b-science-s0",
+ "asked": 0.15,
+ "share": 0.14931374616180768,
+ "widths": [
+  0.05,
+  0.15,
+  0.3,
+  0.5
+ ],
+ "cap": 0.3,
+ "rank": "question",
+ "menu": "all",
+ "uniform": false,
+ "isotropic": false,
+ "predicted_loss": 0.0023759306382982316,
+ "lane_parameters": 1670889984,
+ "lm_parameters": 6525288448,
+ "visual_tokens": 1319.6015625,
+ "text_tokens": 143.68359375,
+ "plan": {
+  "lm.0.attn": [
+   {
+    "mode": "fact",
+    "r_in": 512,
+    "r_out": 256
+   },
+   {
+    "mode": "sur",
+    "r": 96,
+    "r_kv": 224
+   },
+   {
+    "mode": "sur",
+    "r": 48,
+    "r_kv": 96
+   },
+   {
+    "mode": "sur",
+    "r": 24,
+    "r_kv": 48
+   }
+  ],
+  "lm.0.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 1280
+   },
+   {
+    "mode": "fact",
+    "r_in": 512,
+    "r_out": 768
+   },
+   {
+    "mode": "sur",
+    "r": 512,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 256,
+    "r_kv": null
+   }
+  ],
+  "lm.1.attn": [
+   {
+    "mode": "fact",
+    "r_in": 512,
+    "r_out": 256
+   },
+   {
+    "mode": "sur",
+    "r": 80,
+    "r_kv": 128
+   },
+   {
+    "mode": "sur",
+    "r": 48,
+    "r_kv": 48
+   },
+   {
+    "mode": "sur",
+    "r": 24,
+    "r_kv": 16
+   }
+  ],
+  "lm.1.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": 1024
+   },
+   {
+    "mode": "fact",
+    "r_in": 320,
+    "r_out": 512
+   },
+   {
+    "mode": "sur",
+    "r": 448,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 256,
+    "r_kv": null
+   }
+  ],
+  "lm.2.attn": [
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 320
+   },
+   {
+    "mode": "sur",
+    "r": 160,
+    "r_kv": 384
+   },
+   {
+    "mode": "sur",
+    "r": 128,
+    "r_kv": 128
+   },
+   {
+    "mode": "sur",
+    "r": 64,
+    "r_kv": 48
+   }
+  ],
+  "lm.2.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": 1024
+   },
+   {
+    "mode": "fact",
+    "r_in": 448,
+    "r_out": 640
+   },
+   {
+    "mode": "sur",
+    "r": 512,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 256,
+    "r_kv": null
+   }
+  ],
+  "lm.3.attn": [
+   {
+    "mode": "fact",
+    "r_in": 1024,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 448,
+    "r_out": 448
+   },
+   {
+    "mode": "sur",
+    "r": 192,
+    "r_kv": 192
+   },
+   {
+    "mode": "sur",
+    "r": 96,
+    "r_kv": 64
+   }
+  ],
+  "lm.3.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 1280,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 640,
+    "r_out": 768
+   },
+   {
+    "mode": "fact",
+    "r_in": 320,
+    "r_out": 512
+   },
+   {
+    "mode": "sur",
+    "r": 320,
+    "r_kv": null
+   }
+  ],
+  "lm.4.attn": [
+   {
+    "mode": "fact",
+    "r_in": 1024,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 448,
+    "r_out": 512
+   },
+   {
+    "mode": "fact",
+    "r_in": 320,
+    "r_out": 320
+   },
+   {
+    "mode": "sur",
+    "r": 128,
+    "r_kv": 96
+   }
+  ],
+  "lm.4.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 1280,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 1024
+   },
+   {
+    "mode": "fact",
+    "r_in": 448,
+    "r_out": 640
+   },
+   {
+    "mode": "sur",
+    "r": 448,
+    "r_kv": null
+   }
+  ],
+  "lm.5.attn": [
+   {
+    "mode": "fact",
+    "r_in": null,
+    "r_out": 1024
+   },
+   {
+    "mode": "fact",
+    "r_in": 512,
+    "r_out": 512
+   },
+   {
+    "mode": "fact",
+    "r_in": 384,
+    "r_out": 384
+   },
+   {
+    "mode": "sur",
+    "r": 160,
+    "r_kv": 160
+   }
+  ],
+  "lm.5.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 1280,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 1024
+   },
+   {
+    "mode": "fact",
+    "r_in": 448,
+    "r_out": 640
+   },
+   {
+    "mode": "sur",
+    "r": 448,
+    "r_kv": null
+   }
+  ],
+  "lm.6.attn": [
+   {
+    "mode": "fact",
+    "r_in": 1024,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 448,
+    "r_out": 512
+   },
+   {
+    "mode": "fact",
+    "r_in": 256,
+    "r_out": 384
+   },
+   {
+    "mode": "sur",
+    "r": 160,
+    "r_kv": 80
+   }
+  ],
+  "lm.6.ffn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 1280,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": 1024
+   },
+   {
+    "mode": "fact",
+    "r_in": 640,
+    "r_out": 768
+   }
+  ],
+  "lm.7.attn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 384,
+    "r_out": 768
+   },
+   {
+    "mode": "fact",
+    "r_in": 320,
+    "r_out": 640
+   },
+   {
+    "mode": "fact",
+    "r_in": 160,
+    "r_out": 448
+   }
+  ],
+  "lm.7.ffn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 1280,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 1280,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 1024
+   }
+  ],
+  "lm.8.attn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 1024,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 512,
+    "r_out": 640
+   },
+   {
+    "mode": "fact",
+    "r_in": 512,
+    "r_out": 448
+   }
+  ],
+  "lm.8.ffn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 1280,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 1024
+   }
+  ],
+  "lm.9.attn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 512,
+    "r_out": 640
+   },
+   {
+    "mode": "fact",
+    "r_in": 384,
+    "r_out": 512
+   }
+  ],
+  "lm.9.ffn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 1280,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 1280,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 1024
+   }
+  ],
+  "lm.10.attn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 512,
+    "r_out": 640
+   },
+   {
+    "mode": "fact",
+    "r_in": 448,
+    "r_out": 640
+   },
+   {
+    "mode": "sur",
+    "r": 256,
+    "r_kv": 224
+   }
+  ],
+  "lm.10.ffn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 1280,
+    "r_out": null
+   },
+   {
+    "mode": "sur",
+    "r": 1024,
+    "r_kv": null
+   }
+  ],
+  "lm.11.attn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 512,
+    "r_out": 640
+   },
+   {
+    "mode": "fact",
+    "r_in": 384,
+    "r_out": 384
+   }
+  ],
+  "lm.11.ffn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": null,
+    "r_out": 2560
+   },
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": 1024
+   },
+   {
+    "mode": "sur",
+    "r": 896,
+    "r_kv": null
+   }
+  ],
+  "lm.12.attn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 512,
+    "r_out": 640
+   },
+   {
+    "mode": "fact",
+    "r_in": 448,
+    "r_out": 448
+   }
+  ],
+  "lm.12.ffn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": null,
+    "r_out": 2048
+   },
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": 1024
+   },
+   {
+    "mode": "sur",
+    "r": 768,
+    "r_kv": null
+   }
+  ],
+  "lm.13.attn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 1024,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 640,
+    "r_out": 448
+   },
+   {
+    "mode": "fact",
+    "r_in": 512,
+    "r_out": 384
+   }
+  ],
+  "lm.13.ffn": [
+   {
+    "mode": "fact",
+    "r_in": null,
+    "r_out": 2560
+   },
+   {
+    "mode": "fact",
+    "r_in": null,
+    "r_out": 1536
+   },
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": 1024
+   },
+   {
+    "mode": "sur",
+    "r": 640,
+    "r_kv": null
+   }
+  ],
+  "lm.14.attn": [
+   {
+    "mode": "fact",
+    "r_in": null,
+    "r_out": 1024
+   },
+   {
+    "mode": "fact",
+    "r_in": null,
+    "r_out": 896
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 320
+   },
+   {
+    "mode": "sur",
+    "r": 192,
+    "r_kv": 640
+   }
+  ],
+  "lm.14.ffn": [
+   {
+    "mode": "fact",
+    "r_in": null,
+    "r_out": 2048
+   },
+   {
+    "mode": "fact",
+    "r_in": 1024,
+    "r_out": 768
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 768
+   },
+   {
+    "mode": "sur",
+    "r": 384,
+    "r_kv": null
+   }
+  ],
+  "lm.15.attn": [
+   {
+    "mode": "fact",
+    "r_in": null,
+    "r_out": 896
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 320
+   },
+   {
+    "mode": "fact",
+    "r_in": 640,
+    "r_out": 384
+   },
+   {
+    "mode": "sur",
+    "r": 128,
+    "r_kv": 384
+   }
+  ],
+  "lm.15.ffn": [
+   {
+    "mode": "fact",
+    "r_in": null,
+    "r_out": 1536
+   },
+   {
+    "mode": "fact",
+    "r_in": 1024,
+    "r_out": 768
+   },
+   {
+    "mode": "fact",
+    "r_in": 640,
+    "r_out": 448
+   },
+   {
+    "mode": "sur",
+    "r": 256,
+    "r_kv": null
+   }
+  ],
+  "lm.16.attn": [
+   {
+    "mode": "fact",
+    "r_in": 1024,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 320
+   },
+   {
+    "mode": "sur",
+    "r": 192,
+    "r_kv": 640
+   },
+   {
+    "mode": "sur",
+    "r": 80,
+    "r_kv": 384
+   }
+  ],
+  "lm.16.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 1024,
+    "r_out": 768
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 512
+   },
+   {
+    "mode": "sur",
+    "r": 320,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 160,
+    "r_kv": null
+   }
+  ],
+  "lm.17.attn": [
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 320
+   },
+   {
+    "mode": "sur",
+    "r": 160,
+    "r_kv": 640
+   },
+   {
+    "mode": "sur",
+    "r": 80,
+    "r_kv": 448
+   },
+   {
+    "mode": "sur",
+    "r": 32,
+    "r_kv": 256
+   }
+  ],
+  "lm.17.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": 768
+   },
+   {
+    "mode": "fact",
+    "r_in": 448,
+    "r_out": 320
+   },
+   {
+    "mode": "sur",
+    "r": 192,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 80,
+    "r_kv": null
+   }
+  ],
+  "lm.18.attn": [
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 320
+   },
+   {
+    "mode": "sur",
+    "r": 96,
+    "r_kv": 640
+   },
+   {
+    "mode": "sur",
+    "r": 64,
+    "r_kv": 320
+   },
+   {
+    "mode": "sur",
+    "r": 24,
+    "r_kv": 128
+   }
+  ],
+  "lm.18.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 512,
+    "r_out": 448
+   },
+   {
+    "mode": "sur",
+    "r": 192,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 128,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 48,
+    "r_kv": null
+   }
+  ],
+  "lm.19.attn": [
+   {
+    "mode": "sur",
+    "r": 160,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 48,
+    "r_kv": 448
+   },
+   {
+    "mode": "sur",
+    "r": 16,
+    "r_kv": 384
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": 192
+   }
+  ],
+  "lm.19.ffn": [
+   {
+    "mode": "sur",
+    "r": 384,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 80,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 32,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 16,
+    "r_kv": null
+   }
+  ],
+  "lm.20.attn": [
+   {
+    "mode": "sur",
+    "r": 80,
+    "r_kv": 640
+   },
+   {
+    "mode": "sur",
+    "r": 16,
+    "r_kv": 224
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": 128
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 80
+   }
+  ],
+  "lm.20.ffn": [
+   {
+    "mode": "sur",
+    "r": 384,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 96,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 32,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 8,
+    "r_kv": null
+   }
+  ],
+  "lm.21.attn": [
+   {
+    "mode": "sur",
+    "r": 128,
+    "r_kv": 640
+   },
+   {
+    "mode": "sur",
+    "r": 16,
+    "r_kv": 192
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": 96
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 48
+   }
+  ],
+  "lm.21.ffn": [
+   {
+    "mode": "sur",
+    "r": 320,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 64,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 24,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": null
+   }
+  ],
+  "lm.22.attn": [
+   {
+    "mode": "sur",
+    "r": 32,
+    "r_kv": 640
+   },
+   {
+    "mode": "sur",
+    "r": 8,
+    "r_kv": 160
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 48
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 24
+   }
+  ],
+  "lm.22.ffn": [
+   {
+    "mode": "sur",
+    "r": 256,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 80,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 24,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": null
+   }
+  ],
+  "lm.23.attn": [
+   {
+    "mode": "sur",
+    "r": 96,
+    "r_kv": 512
+   },
+   {
+    "mode": "sur",
+    "r": 24,
+    "r_kv": 192
+   },
+   {
+    "mode": "sur",
+    "r": 8,
+    "r_kv": 80
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 24
+   }
+  ],
+  "lm.23.ffn": [
+   {
+    "mode": "sur",
+    "r": 192,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 48,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 16,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": null
+   }
+  ],
+  "lm.24.attn": [
+   {
+    "mode": "sur",
+    "r": 32,
+    "r_kv": 384
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": 128
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 64
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 32
+   }
+  ],
+  "lm.24.ffn": [
+   {
+    "mode": "sur",
+    "r": 128,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 32,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 8,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": null
+   }
+  ],
+  "lm.25.attn": [
+   {
+    "mode": "sur",
+    "r": 32,
+    "r_kv": 320
+   },
+   {
+    "mode": "sur",
+    "r": 8,
+    "r_kv": 160
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 80
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 32
+   }
+  ],
+  "lm.25.ffn": [
+   {
+    "mode": "sur",
+    "r": 128,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 32,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": null
+   }
+  ],
+  "lm.26.attn": [
+   {
+    "mode": "sur",
+    "r": 24,
+    "r_kv": 320
+   },
+   {
+    "mode": "sur",
+    "r": 8,
+    "r_kv": 160
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": 80
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 48
+   }
+  ],
+  "lm.26.ffn": [
+   {
+    "mode": "sur",
+    "r": 64,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 32,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 8,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": null
+   }
+  ],
+  "lm.27.attn": [
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 224
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 160
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 64
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 32
+   }
+  ],
+  "lm.27.ffn": [
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": null
+   }
+  ]
+ },
+ "latency": {
+  "NVIDIA RTX 6000 Ada Generation": {
+   "1": {
+    "image_tokens": 1311.0,
+    "text_tokens": 108.5,
+    "first_token_ms": 249.63218475022586,
+    "prefill_ms": 77.80335474672029,
+    "encoder_ms": 168.1184864937677,
+    "decode_ms": 22.75067349546589,
+    "peak_gb": 20.369767424
+   }
+  }
+ }
+}

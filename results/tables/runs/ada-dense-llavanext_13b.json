@@ -1,0 +1,31 @@
+{
+ "run": "ada-dense-llavanext_13b",
+ "model": "llavanext_13b",
+ "benchmarks": {
+  "SEEDBench_IMG": {
+   "benchmark": "SEEDBench_IMG",
+   "questions": 14232,
+   "accuracy": 71.35328836424958,
+   "unmatched": 0
+  },
+  "ScienceQA_TEST": {
+   "benchmark": "ScienceQA_TEST",
+   "questions": 2017,
+   "accuracy": 72.9300941993059,
+   "unmatched": 0
+  }
+ },
+ "latency": {
+  "NVIDIA RTX 6000 Ada Generation": {
+   "1": {
+    "image_tokens": 2046.0,
+    "text_tokens": 59.0,
+    "first_token_ms": 606.1431362541043,
+    "prefill_ms": 582.9957239984651,
+    "encoder_ms": 18.55726676149061,
+    "decode_ms": 43.65577424323419,
+    "peak_gb": 28.89505024
+   }
+  }
+ }
+}

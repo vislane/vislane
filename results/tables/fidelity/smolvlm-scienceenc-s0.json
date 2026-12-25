@@ -1,0 +1,1051 @@
+{
+ "model": "smolvlm",
+ "calib": "out/calib/smolvlm-scienceenc-s0",
+ "tokens": "image",
+ "benchmark": "ScienceQA_TEST",
+ "questions": 1000,
+ "original": 84.6,
+ "variants": {
+  "enc:0.9": {
+   "share": 0.8999445282970188,
+   "predicted_loss": 0.007390970800770447,
+   "kl": 0.06275575773185965,
+   "kl_se": 0.020562482101473243,
+   "same": 97.8,
+   "change": -0.7,
+   "lost": 14,
+   "won": 7,
+   "p": 0.1892471313476561,
+   "plan": {
+    "enc.0.attn": [
+     {
+      "mode": "fact",
+      "r_in": 96,
+      "r_out": 160
+     }
+    ],
+    "enc.0.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 224,
+      "r_out": 320
+     }
+    ],
+    "enc.1.attn": [
+     {
+      "mode": "fact",
+      "r_in": 128,
+      "r_out": 224
+     }
+    ],
+    "enc.1.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 224,
+      "r_out": 320
+     }
+    ],
+    "enc.2.attn": [
+     {
+      "mode": "fact",
+      "r_in": 224,
+      "r_out": null
+     }
+    ],
+    "enc.2.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 448,
+      "r_out": null
+     }
+    ],
+    "enc.3.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.3.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 448,
+      "r_out": null
+     }
+    ],
+    "enc.4.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.4.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 512,
+      "r_out": null
+     }
+    ],
+    "enc.5.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.5.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 512,
+      "r_out": null
+     }
+    ],
+    "enc.6.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.6.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.7.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.7.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.8.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.8.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.9.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.9.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.10.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.10.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.11.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.11.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.12.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.12.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.13.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.13.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.14.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.14.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.15.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.15.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.16.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.16.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.17.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.17.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.18.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.18.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.19.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.19.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.20.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.20.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.21.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.21.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.22.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.22.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.23.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.23.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.24.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.24.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.25.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.25.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.26.attn": [
+     {
+      "mode": "fact",
+      "r_in": null,
+      "r_out": 256
+     }
+    ],
+    "enc.26.ffn": [
+     {
+      "mode": "dense"
+     }
+    ]
+   }
+  },
+  "enc:0.8": {
+   "share": 0.7985821903862883,
+   "predicted_loss": 0.060493662393128034,
+   "kl": 0.39428279278689116,
+   "kl_se": 0.058653505887976735,
+   "same": 92.9,
+   "change": -3.7,
+   "lost": 53,
+   "won": 16,
+   "p": 9.095063055186247e-06,
+   "plan": {
+    "enc.0.attn": [
+     {
+      "mode": "fact",
+      "r_in": 64,
+      "r_out": 128
+     }
+    ],
+    "enc.0.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 224,
+      "r_out": 320
+     }
+    ],
+    "enc.1.attn": [
+     {
+      "mode": "fact",
+      "r_in": 80,
+      "r_out": 160
+     }
+    ],
+    "enc.1.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 192,
+      "r_out": 320
+     }
+    ],
+    "enc.2.attn": [
+     {
+      "mode": "fact",
+      "r_in": 160,
+      "r_out": 256
+     }
+    ],
+    "enc.2.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 224,
+      "r_out": 320
+     }
+    ],
+    "enc.3.attn": [
+     {
+      "mode": "fact",
+      "r_in": 224,
+      "r_out": null
+     }
+    ],
+    "enc.3.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 224,
+      "r_out": 320
+     }
+    ],
+    "enc.4.attn": [
+     {
+      "mode": "fact",
+      "r_in": 256,
+      "r_out": null
+     }
+    ],
+    "enc.4.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 384,
+      "r_out": null
+     }
+    ],
+    "enc.5.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.5.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 448,
+      "r_out": null
+     }
+    ],
+    "enc.6.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.6.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 448,
+      "r_out": null
+     }
+    ],
+    "enc.7.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.7.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 512,
+      "r_out": null
+     }
+    ],
+    "enc.8.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.8.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 512,
+      "r_out": null
+     }
+    ],
+    "enc.9.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.9.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 512,
+      "r_out": null
+     }
+    ],
+    "enc.10.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.10.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.11.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.11.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.12.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.12.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.13.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.13.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.14.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.14.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.15.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.15.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.16.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.16.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.17.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.17.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.18.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.18.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.19.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.19.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.20.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.20.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.21.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.21.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.22.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.22.ffn": [
+     {
+      "mode": "fact",
+      "r_in": null,
+      "r_out": 512
+     }
+    ],
+    "enc.23.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.23.ffn": [
+     {
+      "mode": "fact",
+      "r_in": null,
+      "r_out": 512
+     }
+    ],
+    "enc.24.attn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.24.ffn": [
+     {
+      "mode": "fact",
+      "r_in": null,
+      "r_out": 512
+     }
+    ],
+    "enc.25.attn": [
+     {
+      "mode": "fact",
+      "r_in": null,
+      "r_out": 320
+     }
+    ],
+    "enc.25.ffn": [
+     {
+      "mode": "dense"
+     }
+    ],
+    "enc.26.attn": [
+     {
+      "mode": "fact",
+      "r_in": 256,
+      "r_out": 160
+     }
+    ],
+    "enc.26.ffn": [
+     {
+      "mode": "fact",
+      "r_in": null,
+      "r_out": 512
+     }
+    ]
+   }
+  },
+  "enc:0.5": {
+   "share": 0.49995597038742134,
+   "predicted_loss": 0.6186565879324917,
+   "kl": 1.0922576715026302,
+   "kl_se": 0.08650820375041426,
+   "same": 81.3,
+   "change": -11.8,
+   "lost": 147,
+   "won": 29,
+   "p": 3.3573606205536097e-20,
+   "plan": {
+    "enc.0.attn": [
+     {
+      "mode": "fact",
+      "r_in": 32,
+      "r_out": 80
+     }
+    ],
+    "enc.0.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 160,
+      "r_out": 192
+     }
+    ],
+    "enc.1.attn": [
+     {
+      "mode": "fact",
+      "r_in": 48,
+      "r_out": 128
+     }
+    ],
+    "enc.1.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 160,
+      "r_out": 192
+     }
+    ],
+    "enc.2.attn": [
+     {
+      "mode": "fact",
+      "r_in": 96,
+      "r_out": 192
+     }
+    ],
+    "enc.2.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 192,
+      "r_out": 256
+     }
+    ],
+    "enc.3.attn": [
+     {
+      "mode": "fact",
+      "r_in": 128,
+      "r_out": 224
+     }
+    ],
+    "enc.3.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 224,
+      "r_out": 256
+     }
+    ],
+    "enc.4.attn": [
+     {
+      "mode": "fact",
+      "r_in": 160,
+      "r_out": 224
+     }
+    ],
+    "enc.4.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 224,
+      "r_out": 256
+     }
+    ],
+    "enc.5.attn": [
+     {
+      "mode": "fact",
+      "r_in": 192,
+      "r_out": 256
+     }
+    ],
+    "enc.5.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 256,
+      "r_out": 256
+     }
+    ],
+    "enc.6.attn": [
+     {
+      "mode": "fact",
+      "r_in": 192,
+      "r_out": 256
+     }
+    ],
+    "enc.6.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 224,
+      "r_out": 320
+     }
+    ],
+    "enc.7.attn": [
+     {
+      "mode": "fact",
+      "r_in": 160,
+      "r_out": 320
+     }
+    ],
+    "enc.7.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 256,
+      "r_out": 256
+     }
+    ],
+    "enc.8.attn": [
+     {
+      "mode": "fact",
+      "r_in": 256,
+      "r_out": null
+     }
+    ],
+    "enc.8.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 224,
+      "r_out": 320
+     }
+    ],
+    "enc.9.attn": [
+     {
+      "mode": "fact",
+      "r_in": 256,
+      "r_out": null
+     }
+    ],
+    "enc.9.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": 224
+     }
+    ],
+    "enc.10.attn": [
+     {
+      "mode": "fact",
+      "r_in": 256,
+      "r_out": null
+     }
+    ],
+    "enc.10.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 384,
+      "r_out": null
+     }
+    ],
+    "enc.11.attn": [
+     {
+      "mode": "fact",
+      "r_in": 256,
+      "r_out": null
+     }
+    ],
+    "enc.11.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 448,
+      "r_out": null
+     }
+    ],
+    "enc.12.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.12.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 448,
+      "r_out": null
+     }
+    ],
+    "enc.13.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.13.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 448,
+      "r_out": null
+     }
+    ],
+    "enc.14.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.14.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 512,
+      "r_out": null
+     }
+    ],
+    "enc.15.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.15.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 448,
+      "r_out": null
+     }
+    ],
+    "enc.16.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.16.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 512,
+      "r_out": null
+     }
+    ],
+    "enc.17.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.17.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 512,
+      "r_out": null
+     }
+    ],
+    "enc.18.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.18.ffn": [
+     {
+      "mode": "fact",
+      "r_in": null,
+      "r_out": 512
+     }
+    ],
+    "enc.19.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.19.ffn": [
+     {
+      "mode": "fact",
+      "r_in": null,
+      "r_out": 512
+     }
+    ],
+    "enc.20.attn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": null
+     }
+    ],
+    "enc.20.ffn": [
+     {
+      "mode": "fact",
+      "r_in": null,
+      "r_out": 384
+     }
+    ],
+    "enc.21.attn": [
+     {
+      "mode": "fact",
+      "r_in": 224,
+      "r_out": 224
+     }
+    ],
+    "enc.21.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": 224
+     }
+    ],
+    "enc.22.attn": [
+     {
+      "mode": "fact",
+      "r_in": 224,
+      "r_out": 224
+     }
+    ],
+    "enc.22.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": 224
+     }
+    ],
+    "enc.23.attn": [
+     {
+      "mode": "fact",
+      "r_in": 224,
+      "r_out": 224
+     }
+    ],
+    "enc.23.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 384,
+      "r_out": 160
+     }
+    ],
+    "enc.24.attn": [
+     {
+      "mode": "fact",
+      "r_in": 224,
+      "r_out": 224
+     }
+    ],
+    "enc.24.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": 224
+     }
+    ],
+    "enc.25.attn": [
+     {
+      "mode": "fact",
+      "r_in": 256,
+      "r_out": 160
+     }
+    ],
+    "enc.25.ffn": [
+     {
+      "mode": "fact",
+      "r_in": null,
+      "r_out": 384
+     }
+    ],
+    "enc.26.attn": [
+     {
+      "mode": "fact",
+      "r_in": 160,
+      "r_out": 96
+     }
+    ],
+    "enc.26.ffn": [
+     {
+      "mode": "fact",
+      "r_in": 320,
+      "r_out": 224
+     }
+    ]
+   }
+  }
+ }
+}

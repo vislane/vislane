@@ -1,0 +1,40 @@
+{
+ "run": "ada-dense-qwen2vl_7b",
+ "model": "qwen2vl_7b",
+ "benchmarks": {
+  "SEEDBench_IMG": {
+   "benchmark": "SEEDBench_IMG",
+   "questions": 14232,
+   "accuracy": 76.29988757729062,
+   "unmatched": 28
+  },
+  "ScienceQA_TEST": {
+   "benchmark": "ScienceQA_TEST",
+   "questions": 2017,
+   "accuracy": 85.47347545860188,
+   "unmatched": 3
+  }
+ },
+ "latency": {
+  "NVIDIA RTX 6000 Ada Generation": {
+   "1": {
+    "image_tokens": 1311.0,
+    "text_tokens": 108.5,
+    "first_token_ms": 396.98177074751584,
+    "prefill_ms": 219.25307824858464,
+    "encoder_ms": 176.35148698900593,
+    "decode_ms": 23.065006746037398,
+    "peak_gb": 16.966902528
+   },
+   "8": {
+    "image_tokens": 1311.0,
+    "text_tokens": 108.5,
+    "first_token_ms": 7932.898118502635,
+    "prefill_ms": 1759.604911749193,
+    "encoder_ms": 6195.992911998474,
+    "decode_ms": 37.1838477512938,
+    "peak_gb": 23.137056768
+   }
+  }
+ }
+}

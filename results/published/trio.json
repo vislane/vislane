@@ -1,0 +1,441 @@
+{
+ "source": "TRIO, first posted as PIO-FVLM (arXiv:2602.04657), Tables I and II",
+ "models": {
+  "LLaVA-1.5-7B": {
+   "Vanilla": {
+    "576": {
+     "gqa": 61.9,
+     "mmbench": 64.7,
+     "mmbench_cn": 58.1,
+     "mme": 1862.0,
+     "pope": 85.9,
+     "scienceqa": 69.5,
+     "vqav2": 78.5,
+     "textvqa": 58.2,
+     "retention": 100.0
+    }
+   },
+   "FastV": {
+    "192": {
+     "gqa": 52.7,
+     "mmbench": 61.2,
+     "mmbench_cn": 57.0,
+     "mme": 1612.0,
+     "pope": 64.8,
+     "scienceqa": 67.3,
+     "vqav2": 67.1,
+     "textvqa": 52.5,
+     "retention": 89.0
+    },
+    "128": {
+     "gqa": 49.6,
+     "mmbench": 56.1,
+     "mmbench_cn": 56.4,
+     "mme": 1490.0,
+     "pope": 59.6,
+     "scienceqa": 60.2,
+     "vqav2": 61.8,
+     "textvqa": 50.6,
+     "retention": 83.2
+    },
+    "64": {
+     "gqa": 46.1,
+     "mmbench": 48.0,
+     "mmbench_cn": 52.7,
+     "mme": 1256.0,
+     "pope": 48.0,
+     "scienceqa": 51.1,
+     "vqav2": 55.0,
+     "textvqa": 47.8,
+     "retention": 74.0
+    }
+   },
+   "PDrop": {
+    "192": {
+     "gqa": 57.1,
+     "mmbench": 63.2,
+     "mmbench_cn": 56.8,
+     "mme": 1766.0,
+     "pope": 82.3,
+     "scienceqa": 68.8,
+     "vqav2": 75.1,
+     "textvqa": 56.1,
+     "retention": 96.2
+    },
+    "128": {
+     "gqa": 56.0,
+     "mmbench": 61.1,
+     "mmbench_cn": 56.6,
+     "mme": 1644.0,
+     "pope": 82.3,
+     "scienceqa": 68.3,
+     "vqav2": 72.9,
+     "textvqa": 55.1,
+     "retention": 94.0
+    },
+    "64": {
+     "gqa": 41.9,
+     "mmbench": 33.3,
+     "mmbench_cn": 50.5,
+     "mme": 1092.0,
+     "pope": 55.9,
+     "scienceqa": 68.6,
+     "vqav2": 69.2,
+     "textvqa": 45.9,
+     "retention": 74.4
+    }
+   },
+   "SparseVLM": {
+    "192": {
+     "gqa": 59.5,
+     "mmbench": 64.1,
+     "mmbench_cn": 53.7,
+     "mme": 1787.0,
+     "pope": 85.3,
+     "scienceqa": 68.7,
+     "vqav2": 75.6,
+     "textvqa": 57.8,
+     "retention": 97.2
+    },
+    "128": {
+     "gqa": 58.4,
+     "mmbench": 64.5,
+     "mmbench_cn": 51.1,
+     "mme": 1746.0,
+     "pope": 85.0,
+     "scienceqa": 68.6,
+     "vqav2": 73.8,
+     "textvqa": 56.7,
+     "retention": 95.6
+    },
+    "64": {
+     "gqa": 53.8,
+     "mmbench": 60.1,
+     "mmbench_cn": 52.7,
+     "mme": 1589.0,
+     "pope": 77.5,
+     "scienceqa": 69.8,
+     "vqav2": 68.2,
+     "textvqa": 53.4,
+     "retention": 90.6
+    }
+   },
+   "DART": {
+    "192": {
+     "gqa": 60.0,
+     "mmbench": 63.6,
+     "mmbench_cn": 57.0,
+     "mme": 1856.0,
+     "pope": 82.8,
+     "scienceqa": 69.8,
+     "vqav2": 76.7,
+     "textvqa": 57.4,
+     "retention": 98.3
+    },
+    "128": {
+     "gqa": 58.7,
+     "mmbench": 63.2,
+     "mmbench_cn": 57.5,
+     "mme": 1840.0,
+     "pope": 80.1,
+     "scienceqa": 69.1,
+     "vqav2": 75.9,
+     "textvqa": 56.4,
+     "retention": 97.0
+    },
+    "64": {
+     "gqa": 55.9,
+     "mmbench": 60.6,
+     "mmbench_cn": 53.2,
+     "mme": 1765.0,
+     "pope": 73.9,
+     "scienceqa": 69.8,
+     "vqav2": 72.4,
+     "textvqa": 54.4,
+     "retention": 92.8
+    }
+   },
+   "TRIO w/o VE": {
+    "192": {
+     "gqa": 61.0,
+     "mmbench": 64.4,
+     "mmbench_cn": 57.6,
+     "mme": 1789.0,
+     "pope": 86.5,
+     "scienceqa": 69.0,
+     "vqav2": 77.7,
+     "textvqa": 57.2,
+     "retention": 98.8
+    },
+    "128": {
+     "gqa": 60.0,
+     "mmbench": 62.9,
+     "mmbench_cn": 57.1,
+     "mme": 1807.0,
+     "pope": 86.7,
+     "scienceqa": 68.5,
+     "vqav2": 76.5,
+     "textvqa": 57.2,
+     "retention": 98.1
+    },
+    "64": {
+     "gqa": 58.0,
+     "mmbench": 61.6,
+     "mmbench_cn": 53.7,
+     "mme": 1681.0,
+     "pope": 84.3,
+     "scienceqa": 68.5,
+     "vqav2": 74.8,
+     "textvqa": 54.9,
+     "retention": 94.7
+    }
+   },
+   "VisionZip": {
+    "192": {
+     "gqa": 59.3,
+     "mmbench": 63.0,
+     "mmbench_cn": 57.3,
+     "mme": 1782.0,
+     "pope": 85.3,
+     "scienceqa": 68.9,
+     "vqav2": 76.8,
+     "textvqa": 57.3,
+     "retention": 97.8
+    },
+    "128": {
+     "gqa": 57.6,
+     "mmbench": 62.0,
+     "mmbench_cn": 56.7,
+     "mme": 1761.7,
+     "pope": 83.2,
+     "scienceqa": 68.9,
+     "vqav2": 75.6,
+     "textvqa": 56.8,
+     "retention": 96.4
+    },
+    "64": {
+     "gqa": 55.1,
+     "mmbench": 60.1,
+     "mmbench_cn": 55.4,
+     "mme": 1690.0,
+     "pope": 77.0,
+     "scienceqa": 69.0,
+     "vqav2": 72.4,
+     "textvqa": 55.5,
+     "retention": 93.0
+    }
+   },
+   "HoloV": {
+    "192": {
+     "gqa": 59.0,
+     "mmbench": 65.4,
+     "mmbench_cn": 58.0,
+     "mme": 1820.0,
+     "pope": 85.6,
+     "scienceqa": 69.8,
+     "vqav2": 76.7,
+     "textvqa": 57.4,
+     "retention": 98.7
+    },
+    "128": {
+     "gqa": 57.7,
+     "mmbench": 63.9,
+     "mmbench_cn": 56.5,
+     "mme": 1802.0,
+     "pope": 84.0,
+     "scienceqa": 69.8,
+     "vqav2": 75.5,
+     "textvqa": 56.8,
+     "retention": 97.2
+    },
+    "64": {
+     "gqa": 55.3,
+     "mmbench": 63.3,
+     "mmbench_cn": 55.1,
+     "mme": 1715.0,
+     "pope": 80.3,
+     "scienceqa": 69.5,
+     "vqav2": 72.8,
+     "textvqa": 55.4,
+     "retention": 94.4
+    }
+   },
+   "SCOPE": {
+    "192": {
+     "gqa": 60.1,
+     "mmbench": 63.6,
+     "mmbench_cn": 56.8,
+     "mme": 1804.0,
+     "pope": 86.4,
+     "scienceqa": 68.8,
+     "vqav2": 77.2,
+     "textvqa": 57.7,
+     "retention": 98.3
+    },
+    "128": {
+     "gqa": 59.7,
+     "mmbench": 62.5,
+     "mmbench_cn": 56.9,
+     "mme": 1776.0,
+     "pope": 86.1,
+     "scienceqa": 68.4,
+     "vqav2": 76.5,
+     "textvqa": 57.2,
+     "retention": 97.5
+    },
+    "64": {
+     "gqa": 58.3,
+     "mmbench": 61.7,
+     "mmbench_cn": 54.4,
+     "mme": 1698.0,
+     "pope": 83.9,
+     "scienceqa": 68.6,
+     "vqav2": 75.3,
+     "textvqa": 56.6,
+     "retention": 95.4
+    }
+   },
+   "TRIO": {
+    "192": {
+     "gqa": 61.1,
+     "mmbench": 64.2,
+     "mmbench_cn": 57.9,
+     "mme": 1808.0,
+     "pope": 86.4,
+     "scienceqa": 68.2,
+     "vqav2": 77.9,
+     "textvqa": 57.4,
+     "retention": 98.9
+    },
+    "128": {
+     "gqa": 60.0,
+     "mmbench": 62.9,
+     "mmbench_cn": 56.7,
+     "mme": 1799.0,
+     "pope": 86.4,
+     "scienceqa": 69.2,
+     "vqav2": 77.1,
+     "textvqa": 57.0,
+     "retention": 98.1
+    },
+    "64": {
+     "gqa": 58.3,
+     "mmbench": 61.6,
+     "mmbench_cn": 56.5,
+     "mme": 1744.0,
+     "pope": 86.4,
+     "scienceqa": 68.6,
+     "vqav2": 75.9,
+     "textvqa": 56.2,
+     "retention": 96.6
+    }
+   }
+  },
+  "LLaVA-NeXT-7B": {
+   "Vanilla": {
+    "2880": {
+     "gqa": 64.2,
+     "mmbench": 67.4,
+     "mmbench_cn": 60.6,
+     "mme": 1851.0,
+     "pope": 86.5,
+     "scienceqa": 70.1,
+     "vqav2": 81.8,
+     "textvqa": 61.4,
+     "retention": 100.0
+    }
+   },
+   "FastV": {
+    "320": {
+     "gqa": 55.9,
+     "mmbench": 61.6,
+     "mmbench_cn": 51.9,
+     "mme": 1661.0,
+     "pope": 71.7,
+     "scienceqa": 62.8,
+     "vqav2": 71.9,
+     "textvqa": 55.7,
+     "retention": 88.1
+    }
+   },
+   "SparseVLM": {
+    "320": {
+     "gqa": 56.1,
+     "mmbench": 60.6,
+     "mmbench_cn": 54.5,
+     "mme": 1533.0,
+     "pope": 82.4,
+     "scienceqa": 66.1,
+     "vqav2": 71.5,
+     "textvqa": 58.4,
+     "retention": 90.3
+    }
+   },
+   "VisionZip": {
+    "320": {
+     "gqa": 59.3,
+     "mmbench": 63.1,
+     "mmbench_cn": 55.6,
+     "mme": 1702.0,
+     "pope": 82.1,
+     "scienceqa": 67.3,
+     "vqav2": 76.2,
+     "textvqa": 58.9,
+     "retention": 93.7
+    }
+   },
+   "CDPruner": {
+    "320": {
+     "gqa": 61.6,
+     "mmbench": 65.5,
+     "mmbench_cn": 55.7,
+     "mme": 1453.0,
+     "pope": 87.2,
+     "scienceqa": 67.8,
+     "vqav2": 78.4,
+     "textvqa": 57.4,
+     "retention": 93.8
+    }
+   },
+   "DART": {
+    "320": {
+     "gqa": 61.7,
+     "mmbench": 65.3,
+     "mmbench_cn": 58.2,
+     "mme": 1710.0,
+     "pope": 84.1,
+     "scienceqa": 68.4,
+     "vqav2": 79.1,
+     "textvqa": 58.7,
+     "retention": 96.1
+    }
+   },
+   "HoloV": {
+    "320": {
+     "gqa": 61.7,
+     "mmbench": 65.3,
+     "mmbench_cn": 57.5,
+     "mme": 1738.0,
+     "pope": 83.9,
+     "scienceqa": 68.9,
+     "vqav2": 79.5,
+     "textvqa": 58.7,
+     "retention": 96.2
+    }
+   },
+   "TRIO": {
+    "320": {
+     "gqa": 61.8,
+     "mmbench": 66.2,
+     "mmbench_cn": 59.5,
+     "mme": 1795.0,
+     "pope": 84.5,
+     "scienceqa": 68.9,
+     "vqav2": 79.3,
+     "textvqa": 58.3,
+     "retention": 97.2
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "run": "epyc-llava15_7b-general-s0-0.15",
+ "model": "llava15_7b",
+ "benchmarks": {},
+ "latency": {
+  "AMD EPYC 9655 96-Core Processor, 96 threads": {
+   "1": {
+    "image_tokens": 576.0,
+    "text_tokens": 87.5,
+    "first_token_ms": 880.4703370551579,
+    "prefill_ms": 743.4931330499239,
+    "encoder_ms": 217.07687998423353,
+    "decode_ms": 69.59354953141883,
+    "peak_gb": 0.0
+   },
+   "8": {
+    "image_tokens": 576.0,
+    "text_tokens": 87.5,
+    "first_token_ms": 3696.929882047698,
+    "prefill_ms": 3222.717297030613,
+    "encoder_ms": 670.0877040275373,
+    "decode_ms": 158.744705026038,
+    "peak_gb": 0.0
+   }
+  }
+ }
+}

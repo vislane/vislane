@@ -1,0 +1,1484 @@
+{
+ "run": "apu-llavanext_7b-general-s0-0.15",
+ "model": "llavanext_7b",
+ "benchmarks": {
+  "gqa": {
+   "benchmark": "gqa",
+   "questions": 12578,
+   "accuracy": 64.12784226427095,
+   "same": 93.59993639688345,
+   "lost": 230,
+   "won": 205,
+   "p": 0.24982159608778173
+  },
+  "mmbench": {
+   "benchmark": "mmbench",
+   "questions": 4329,
+   "accuracy": 67.78350515463917,
+   "per_row": 75.999075999076,
+   "same": 97.36659736659736,
+   "lost": 46,
+   "won": 31,
+   "p": 0.11001559898513462
+  },
+  "mme": {
+   "benchmark": "mme",
+   "questions": 2374,
+   "accuracy": 79.61246840775063,
+   "cognition": 311.07142857142856,
+   "perception": 1478.6664665866347,
+   "total": 1789.737895158063,
+   "same": 97.80960404380792,
+   "lost": 33,
+   "won": 19,
+   "p": 0.07039422106706363
+  },
+  "pope": {
+   "benchmark": "pope",
+   "questions": 9000,
+   "accuracy": 87.44444444444444,
+   "f1": 86.18581907090464,
+   "same": 98.96666666666667,
+   "lost": 59,
+   "won": 34,
+   "p": 0.012400602797937496
+  },
+  "scienceqa": {
+   "benchmark": "scienceqa",
+   "questions": 2017,
+   "accuracy": 69.45959345562717,
+   "same": 95.4387704511651,
+   "lost": 42,
+   "won": 29,
+   "p": 0.15391276932645562
+  },
+  "textvqa": {
+   "benchmark": "textvqa",
+   "questions": 5000,
+   "accuracy": 59.06,
+   "same": 86.54,
+   "lost": 246,
+   "won": 115,
+   "p": 4.577636809663665e-12
+  }
+ },
+ "calib": "out/calib/llavanext_7b-general-s0",
+ "asked": 0.15,
+ "share": 0.14991709358397778,
+ "widths": [
+  0.05,
+  0.15,
+  0.3,
+  0.5
+ ],
+ "cap": 0.3,
+ "rank": "question",
+ "menu": "all",
+ "uniform": false,
+ "isotropic": false,
+ "predicted_loss": 0.0005442065987974761,
+ "lane_parameters": 1806680576,
+ "lm_parameters": 6476005376,
+ "visual_tokens": 2151.3046875,
+ "text_tokens": 78.18359375,
+ "plan": {
+  "lm.0.attn": [
+   {
+    "mode": "fact",
+    "r_in": 160,
+    "r_out": 160
+   },
+   {
+    "mode": "fact",
+    "r_in": 48,
+    "r_out": 48
+   },
+   {
+    "mode": "fact",
+    "r_in": 48,
+    "r_out": 24
+   },
+   {
+    "mode": "sur",
+    "r": 8,
+    "r_kv": 48
+   }
+  ],
+  "lm.0.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 320,
+    "r_out": 320
+   },
+   {
+    "mode": "fact",
+    "r_in": 16,
+    "r_out": 80
+   },
+   {
+    "mode": "sur",
+    "r": 48,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 16,
+    "r_kv": null
+   }
+  ],
+  "lm.1.attn": [
+   {
+    "mode": "fact",
+    "r_in": 448,
+    "r_out": 256
+   },
+   {
+    "mode": "fact",
+    "r_in": 48,
+    "r_out": 96
+   },
+   {
+    "mode": "sur",
+    "r": 32,
+    "r_kv": 32
+   },
+   {
+    "mode": "sur",
+    "r": 16,
+    "r_kv": 24
+   }
+  ],
+  "lm.1.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 640,
+    "r_out": 1280
+   },
+   {
+    "mode": "fact",
+    "r_in": 224,
+    "r_out": 384
+   },
+   {
+    "mode": "fact",
+    "r_in": 128,
+    "r_out": 160
+   },
+   {
+    "mode": "fact",
+    "r_in": 48,
+    "r_out": 48
+   }
+  ],
+  "lm.2.attn": [
+   {
+    "mode": "fact",
+    "r_in": 640,
+    "r_out": 640
+   },
+   {
+    "mode": "fact",
+    "r_in": 160,
+    "r_out": 256
+   },
+   {
+    "mode": "fact",
+    "r_in": 128,
+    "r_out": 160
+   },
+   {
+    "mode": "sur",
+    "r": 48,
+    "r_kv": 128
+   }
+  ],
+  "lm.2.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 384,
+    "r_out": 768
+   },
+   {
+    "mode": "fact",
+    "r_in": 256,
+    "r_out": 384
+   },
+   {
+    "mode": "sur",
+    "r": 160,
+    "r_kv": null
+   }
+  ],
+  "lm.3.attn": [
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 768
+   },
+   {
+    "mode": "fact",
+    "r_in": 224,
+    "r_out": 320
+   },
+   {
+    "mode": "fact",
+    "r_in": 160,
+    "r_out": 192
+   },
+   {
+    "mode": "sur",
+    "r": 64,
+    "r_kv": 96
+   }
+  ],
+  "lm.3.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 1280,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 640,
+    "r_out": 1536
+   },
+   {
+    "mode": "fact",
+    "r_in": 448,
+    "r_out": 768
+   },
+   {
+    "mode": "sur",
+    "r": 320,
+    "r_kv": null
+   }
+  ],
+  "lm.4.attn": [
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 896
+   },
+   {
+    "mode": "fact",
+    "r_in": 256,
+    "r_out": 512
+   },
+   {
+    "mode": "fact",
+    "r_in": 192,
+    "r_out": 320
+   },
+   {
+    "mode": "sur",
+    "r": 96,
+    "r_kv": 96
+   }
+  ],
+  "lm.4.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 1536,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 640,
+    "r_out": 1536
+   },
+   {
+    "mode": "fact",
+    "r_in": 640,
+    "r_out": 1024
+   },
+   {
+    "mode": "fact",
+    "r_in": 256,
+    "r_out": 448
+   }
+  ],
+  "lm.5.attn": [
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": 640
+   },
+   {
+    "mode": "fact",
+    "r_in": 448,
+    "r_out": 640
+   },
+   {
+    "mode": "fact",
+    "r_in": 320,
+    "r_out": 448
+   },
+   {
+    "mode": "sur",
+    "r": 160,
+    "r_kv": 160
+   }
+  ],
+  "lm.5.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 1536,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 1280,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 1280
+   },
+   {
+    "mode": "fact",
+    "r_in": 320,
+    "r_out": 512
+   }
+  ],
+  "lm.6.attn": [
+   {
+    "mode": "fact",
+    "r_in": 1024,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 896
+   },
+   {
+    "mode": "fact",
+    "r_in": 512,
+    "r_out": 640
+   },
+   {
+    "mode": "fact",
+    "r_in": 256,
+    "r_out": 320
+   }
+  ],
+  "lm.6.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 1536,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 1536,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 1280
+   },
+   {
+    "mode": "fact",
+    "r_in": 384,
+    "r_out": 640
+   }
+  ],
+  "lm.7.attn": [
+   {
+    "mode": "fact",
+    "r_in": null,
+    "r_out": 1536
+   },
+   {
+    "mode": "fact",
+    "r_in": 1024,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 640,
+    "r_out": 896
+   },
+   {
+    "mode": "fact",
+    "r_in": 320,
+    "r_out": 448
+   }
+  ],
+  "lm.7.ffn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 1536,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 1280,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 512,
+    "r_out": 768
+   }
+  ],
+  "lm.8.attn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 1024,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 896
+   },
+   {
+    "mode": "fact",
+    "r_in": 384,
+    "r_out": 512
+   }
+  ],
+  "lm.8.ffn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 1536,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 1280,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 640,
+    "r_out": 896
+   }
+  ],
+  "lm.9.attn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 1024,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 896
+   },
+   {
+    "mode": "fact",
+    "r_in": 512,
+    "r_out": 640
+   }
+  ],
+  "lm.9.ffn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 1536,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 1536,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 640,
+    "r_out": 896
+   }
+  ],
+  "lm.10.attn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 1024,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 1024,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 640,
+    "r_out": 640
+   }
+  ],
+  "lm.10.ffn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 1536,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 1536,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 768
+   }
+  ],
+  "lm.11.attn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": null,
+    "r_out": 1280
+   },
+   {
+    "mode": "fact",
+    "r_in": 1024,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 640
+   }
+  ],
+  "lm.11.ffn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 1536,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": 1024
+   },
+   {
+    "mode": "fact",
+    "r_in": 640,
+    "r_out": 768
+   }
+  ],
+  "lm.12.attn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 1024,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": 640
+   },
+   {
+    "mode": "fact",
+    "r_in": 640,
+    "r_out": 512
+   }
+  ],
+  "lm.12.ffn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 1536,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 896
+   },
+   {
+    "mode": "sur",
+    "r": 256,
+    "r_kv": null
+   }
+  ],
+  "lm.13.attn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": 640
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 512
+   },
+   {
+    "mode": "sur",
+    "r": 128,
+    "r_kv": 320
+   }
+  ],
+  "lm.13.ffn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 1536,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 640,
+    "r_out": 768
+   },
+   {
+    "mode": "fact",
+    "r_in": 160,
+    "r_out": 192
+   }
+  ],
+  "lm.14.attn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": null,
+    "r_out": 896
+   },
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": 512
+   },
+   {
+    "mode": "sur",
+    "r": 96,
+    "r_kv": 384
+   }
+  ],
+  "lm.14.ffn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": 1024
+   },
+   {
+    "mode": "fact",
+    "r_in": 448,
+    "r_out": 640
+   },
+   {
+    "mode": "sur",
+    "r": 160,
+    "r_kv": null
+   }
+  ],
+  "lm.15.attn": [
+   {
+    "mode": "fact",
+    "r_in": null,
+    "r_out": 1536
+   },
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": 640
+   },
+   {
+    "mode": "fact",
+    "r_in": 640,
+    "r_out": 384
+   },
+   {
+    "mode": "sur",
+    "r": 64,
+    "r_kv": 224
+   }
+  ],
+  "lm.15.ffn": [
+   {
+    "mode": "dense"
+   },
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": 1024
+   },
+   {
+    "mode": "fact",
+    "r_in": 448,
+    "r_out": 512
+   },
+   {
+    "mode": "sur",
+    "r": 128,
+    "r_kv": null
+   }
+  ],
+  "lm.16.attn": [
+   {
+    "mode": "fact",
+    "r_in": null,
+    "r_out": 1280
+   },
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": 640
+   },
+   {
+    "mode": "sur",
+    "r": 160,
+    "r_kv": 640
+   },
+   {
+    "mode": "sur",
+    "r": 48,
+    "r_kv": 256
+   }
+  ],
+  "lm.16.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 1536,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 1024
+   },
+   {
+    "mode": "fact",
+    "r_in": 320,
+    "r_out": 448
+   },
+   {
+    "mode": "sur",
+    "r": 96,
+    "r_kv": null
+   }
+  ],
+  "lm.17.attn": [
+   {
+    "mode": "fact",
+    "r_in": null,
+    "r_out": 1024
+   },
+   {
+    "mode": "sur",
+    "r": 224,
+    "r_kv": 1280
+   },
+   {
+    "mode": "sur",
+    "r": 96,
+    "r_kv": 768
+   },
+   {
+    "mode": "sur",
+    "r": 8,
+    "r_kv": 224
+   }
+  ],
+  "lm.17.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 1536,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 640,
+    "r_out": 768
+   },
+   {
+    "mode": "sur",
+    "r": 224,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 32,
+    "r_kv": null
+   }
+  ],
+  "lm.18.attn": [
+   {
+    "mode": "fact",
+    "r_in": 1024,
+    "r_out": 384
+   },
+   {
+    "mode": "sur",
+    "r": 160,
+    "r_kv": 640
+   },
+   {
+    "mode": "sur",
+    "r": 48,
+    "r_kv": 256
+   },
+   {
+    "mode": "sur",
+    "r": 8,
+    "r_kv": 96
+   }
+  ],
+  "lm.18.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 1536,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 512,
+    "r_out": 640
+   },
+   {
+    "mode": "sur",
+    "r": 224,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 32,
+    "r_kv": null
+   }
+  ],
+  "lm.19.attn": [
+   {
+    "mode": "fact",
+    "r_in": null,
+    "r_out": 896
+   },
+   {
+    "mode": "sur",
+    "r": 192,
+    "r_kv": 768
+   },
+   {
+    "mode": "sur",
+    "r": 64,
+    "r_kv": 384
+   },
+   {
+    "mode": "sur",
+    "r": 8,
+    "r_kv": 96
+   }
+  ],
+  "lm.19.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 1536,
+    "r_out": null
+   },
+   {
+    "mode": "fact",
+    "r_in": 448,
+    "r_out": 512
+   },
+   {
+    "mode": "sur",
+    "r": 160,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 16,
+    "r_kv": null
+   }
+  ],
+  "lm.20.attn": [
+   {
+    "mode": "fact",
+    "r_in": 1024,
+    "r_out": 384
+   },
+   {
+    "mode": "sur",
+    "r": 128,
+    "r_kv": 768
+   },
+   {
+    "mode": "sur",
+    "r": 48,
+    "r_kv": 320
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": 80
+   }
+  ],
+  "lm.20.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 1280,
+    "r_out": null
+   },
+   {
+    "mode": "sur",
+    "r": 384,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 128,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 8,
+    "r_kv": null
+   }
+  ],
+  "lm.21.attn": [
+   {
+    "mode": "sur",
+    "r": 256,
+    "r_kv": 1280
+   },
+   {
+    "mode": "sur",
+    "r": 80,
+    "r_kv": 640
+   },
+   {
+    "mode": "sur",
+    "r": 16,
+    "r_kv": 256
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": 48
+   }
+  ],
+  "lm.21.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": 1024
+   },
+   {
+    "mode": "sur",
+    "r": 320,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 96,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": null
+   }
+  ],
+  "lm.22.attn": [
+   {
+    "mode": "sur",
+    "r": 256,
+    "r_kv": 1280
+   },
+   {
+    "mode": "sur",
+    "r": 64,
+    "r_kv": 512
+   },
+   {
+    "mode": "sur",
+    "r": 16,
+    "r_kv": 224
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": 48
+   }
+  ],
+  "lm.22.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": 1024
+   },
+   {
+    "mode": "sur",
+    "r": 256,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 64,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": null
+   }
+  ],
+  "lm.23.attn": [
+   {
+    "mode": "sur",
+    "r": 192,
+    "r_kv": 896
+   },
+   {
+    "mode": "sur",
+    "r": 48,
+    "r_kv": 320
+   },
+   {
+    "mode": "sur",
+    "r": 8,
+    "r_kv": 128
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": 24
+   }
+  ],
+  "lm.23.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 896,
+    "r_out": 1024
+   },
+   {
+    "mode": "sur",
+    "r": 224,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 48,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": null
+   }
+  ],
+  "lm.24.attn": [
+   {
+    "mode": "sur",
+    "r": 160,
+    "r_kv": 1280
+   },
+   {
+    "mode": "sur",
+    "r": 32,
+    "r_kv": 512
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": 224
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 48
+   }
+  ],
+  "lm.24.ffn": [
+   {
+    "mode": "fact",
+    "r_in": 768,
+    "r_out": 768
+   },
+   {
+    "mode": "sur",
+    "r": 160,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 24,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": null
+   }
+  ],
+  "lm.25.attn": [
+   {
+    "mode": "sur",
+    "r": 80,
+    "r_kv": 768
+   },
+   {
+    "mode": "sur",
+    "r": 8,
+    "r_kv": 256
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": 96
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 24
+   }
+  ],
+  "lm.25.ffn": [
+   {
+    "mode": "sur",
+    "r": 512,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 128,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 16,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": null
+   }
+  ],
+  "lm.26.attn": [
+   {
+    "mode": "sur",
+    "r": 128,
+    "r_kv": 1024
+   },
+   {
+    "mode": "sur",
+    "r": 16,
+    "r_kv": 448
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": 128
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 24
+   }
+  ],
+  "lm.26.ffn": [
+   {
+    "mode": "sur",
+    "r": 320,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 64,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": null
+   }
+  ],
+  "lm.27.attn": [
+   {
+    "mode": "sur",
+    "r": 64,
+    "r_kv": 320
+   },
+   {
+    "mode": "sur",
+    "r": 8,
+    "r_kv": 32
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": 8
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 4
+   }
+  ],
+  "lm.27.ffn": [
+   {
+    "mode": "sur",
+    "r": 320,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 64,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 8,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": null
+   }
+  ],
+  "lm.28.attn": [
+   {
+    "mode": "sur",
+    "r": 64,
+    "r_kv": 512
+   },
+   {
+    "mode": "sur",
+    "r": 8,
+    "r_kv": 224
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": 64
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 8
+   }
+  ],
+  "lm.28.ffn": [
+   {
+    "mode": "sur",
+    "r": 224,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 32,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": null
+   }
+  ],
+  "lm.29.attn": [
+   {
+    "mode": "sur",
+    "r": 24,
+    "r_kv": 768
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": 320
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 64
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 16
+   }
+  ],
+  "lm.29.ffn": [
+   {
+    "mode": "sur",
+    "r": 64,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 8,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": null
+   }
+  ],
+  "lm.30.attn": [
+   {
+    "mode": "sur",
+    "r": 16,
+    "r_kv": 320
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": 80
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": 16
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 4
+   }
+  ],
+  "lm.30.ffn": [
+   {
+    "mode": "sur",
+    "r": 48,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 8,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 4,
+    "r_kv": null
+   }
+  ],
+  "lm.31.attn": [
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 320
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 80
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 24
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": 8
+   }
+  ],
+  "lm.31.ffn": [
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": null
+   },
+   {
+    "mode": "sur",
+    "r": 0,
+    "r_kv": null
+   }
+  ]
+ },
+ "latency": {
+  "AMD Radeon Graphics": {
+   "1": {
+    "image_tokens": 2046.0,
+    "text_tokens": 59.0,
+    "first_token_ms": 86.57867298461497,
+    "prefill_ms": 71.37742251507007,
+    "encoder_ms": 15.201250469544902,
+    "decode_ms": 18.181730731157586,
+    "peak_gb": 21.059463424
+   },
+   "8": {
+    "image_tokens": 2046.0,
+    "text_tokens": 59.0,
+    "first_token_ms": 495.1520332833752,
+    "prefill_ms": 404.5423309726175,
+    "encoder_ms": 72.87558176903985,
+    "decode_ms": 33.61863101599738,
+    "peak_gb": 43.1081152
+   }
+  }
+ }
+}

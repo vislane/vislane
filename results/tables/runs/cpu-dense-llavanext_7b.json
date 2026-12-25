@@ -1,0 +1,18 @@
+{
+ "run": "cpu-dense-llavanext_7b",
+ "model": "llavanext_7b",
+ "benchmarks": {
+  "SEEDBench_IMG": {
+   "benchmark": "SEEDBench_IMG",
+   "questions": 14232,
+   "accuracy": 69.18915120854413,
+   "unmatched": 0
+  },
+  "ScienceQA_TEST": {
+   "benchmark": "ScienceQA_TEST",
+   "questions": 2017,
+   "accuracy": 69.41001487357461,
+   "unmatched": 2
+  }
+ }
+}

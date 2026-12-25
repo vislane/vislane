@@ -1,0 +1,5 @@
+{
+ "note": "seconds; moments (256 prompts, two draws) on one MI300A, from the record of the run; ranking and closed forms on 24 cores of the same package, from its logs",
+ "llava15_7b-general-s0": {"moments": 249, "salience": 27, "solve": 451},
+ "llavanext_7b-general-s0": {"moments": 461, "salience": 80, "solve": 448}
+}

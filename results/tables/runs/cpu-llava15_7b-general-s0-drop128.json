@@ -1,0 +1,67 @@
+{
+ "run": "cpu-llava15_7b-general-s0-drop128",
+ "model": "llava15_7b",
+ "benchmarks": {
+  "gqa": {
+   "benchmark": "gqa",
+   "questions": 12578,
+   "accuracy": 57.50516775321991,
+   "same": 80.9031642550485,
+   "lost": 1065,
+   "won": 516,
+   "p": 4.4250745275580304e-44
+  },
+  "mmbench": {
+   "benchmark": "mmbench",
+   "questions": 4329,
+   "accuracy": 62.7147766323024,
+   "per_row": 73.25017325017325,
+   "same": 91.08339108339108,
+   "lost": 158,
+   "won": 124,
+   "p": 0.04920748817504785
+  },
+  "mme": {
+   "benchmark": "mme",
+   "questions": 2374,
+   "accuracy": 77.37994945240101,
+   "cognition": 340.0,
+   "perception": 1415.749799919968,
+   "total": 1755.749799919968,
+   "same": 90.43807919123842,
+   "lost": 140,
+   "won": 85,
+   "p": 0.0002988591757323651
+  },
+  "pope": {
+   "benchmark": "pope",
+   "questions": 9000,
+   "accuracy": 84.66666666666667,
+   "f1": 82.81444582814446,
+   "same": 93.41111111111111,
+   "lost": 390,
+   "won": 203,
+   "p": 1.3400516011154545e-14
+  },
+  "scienceqa": {
+   "benchmark": "scienceqa",
+   "questions": 2017,
+   "accuracy": 68.4680218145761,
+   "same": 90.9766980664353,
+   "lost": 76,
+   "won": 66,
+   "p": 0.45020799234926046
+  },
+  "textvqa": {
+   "benchmark": "textvqa",
+   "questions": 5000,
+   "accuracy": 57.318,
+   "same": 79.7,
+   "lost": 263,
+   "won": 220,
+   "p": 0.05588358731079291
+  }
+ },
+ "calib": "out/calib/llava15_7b-general-s0",
+ "keep": 128
+}

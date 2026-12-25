@@ -1,0 +1,53 @@
+{
+ "run": "cpu-dense-llava15_7b",
+ "model": "llava15_7b",
+ "benchmarks": {
+  "SEEDBench_IMG": {
+   "benchmark": "SEEDBench_IMG",
+   "questions": 14232,
+   "accuracy": 60.11804384485666,
+   "unmatched": 1358
+  },
+  "ScienceQA_TEST": {
+   "benchmark": "ScienceQA_TEST",
+   "questions": 2017,
+   "accuracy": 67.87307882994547,
+   "unmatched": 14
+  },
+  "gqa": {
+   "benchmark": "gqa",
+   "questions": 12578,
+   "accuracy": 61.86993162664971
+  },
+  "mmbench": {
+   "benchmark": "mmbench",
+   "questions": 4329,
+   "accuracy": 65.29209621993127,
+   "per_row": 74.03557403557403
+  },
+  "mme": {
+   "benchmark": "mme",
+   "questions": 2374,
+   "accuracy": 79.69671440606571,
+   "cognition": 346.7857142857143,
+   "perception": 1524.0496198479393,
+   "total": 1870.8353341336535
+  },
+  "pope": {
+   "benchmark": "pope",
+   "questions": 9000,
+   "accuracy": 86.74444444444444,
+   "f1": 85.56214449957642
+  },
+  "scienceqa": {
+   "benchmark": "scienceqa",
+   "questions": 2017,
+   "accuracy": 68.96380763510163
+  },
+  "textvqa": {
+   "benchmark": "textvqa",
+   "questions": 5000,
+   "accuracy": 58.112
+  }
+ }
+}

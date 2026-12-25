@@ -1,0 +1,475 @@
+{
+ "source": "LSVD (arXiv:2606.00573v2), appendix table appx-svd-result, FP16, low rank only",
+ "models": {
+  "smolvlm": {
+   "original": {
+    "scienceqa": 84.58,
+    "seed": 68.47
+   },
+   "SVD-LLM": {
+    "90": {
+     "scienceqa": 40.06,
+     "seed": 32.49
+    },
+    "80": {
+     "scienceqa": 17.2,
+     "seed": 15.89
+    },
+    "70": {
+     "scienceqa": 3.82,
+     "seed": 4.6
+    },
+    "60": {
+     "scienceqa": 0.64,
+     "seed": 3.56
+    },
+    "50": {
+     "scienceqa": 0.69,
+     "seed": 1.23
+    }
+   },
+   "QSVD-noQ": {
+    "90": {
+     "scienceqa": 77.0,
+     "seed": 64.8
+    },
+    "80": {
+     "scienceqa": 62.77,
+     "seed": 50.46
+    },
+    "70": {
+     "scienceqa": 42.59,
+     "seed": 36.24
+    },
+    "60": {
+     "scienceqa": 9.87,
+     "seed": 3.6
+    },
+    "50": {
+     "scienceqa": 0.2,
+     "seed": 2.25
+    }
+   },
+   "WSVD-noQ": {
+    "90": {
+     "scienceqa": 76.3,
+     "seed": 65.78
+    },
+    "80": {
+     "scienceqa": 71.74,
+     "seed": 63.29
+    },
+    "70": {
+     "scienceqa": 60.93,
+     "seed": 54.45
+    },
+    "60": {
+     "scienceqa": 39.51,
+     "seed": 29.22
+    },
+    "50": {
+     "scienceqa": 27.27,
+     "seed": 27.35
+    }
+   },
+   "LSVD-noQ": {
+    "90": {
+     "scienceqa": 84.58,
+     "seed": 68.54
+    },
+    "80": {
+     "scienceqa": 83.69,
+     "seed": 68.1
+    },
+    "70": {
+     "scienceqa": 82.0,
+     "seed": 67.62
+    },
+    "60": {
+     "scienceqa": 81.11,
+     "seed": 67.12
+    },
+    "50": {
+     "scienceqa": 78.14,
+     "seed": 66.17
+    }
+   }
+  },
+  "qwen2vl_7b": {
+   "original": {
+    "scienceqa": 84.38,
+    "seed": 76.29
+   },
+   "SVD-LLM": {
+    "90": {
+     "scienceqa": 82.8,
+     "seed": 74.74
+    },
+    "80": {
+     "scienceqa": 81.11,
+     "seed": 74.27
+    },
+    "70": {
+     "scienceqa": 80.32,
+     "seed": 71.85
+    },
+    "60": {
+     "scienceqa": 77.34,
+     "seed": 60.83
+    },
+    "50": {
+     "scienceqa": 69.31,
+     "seed": 44.36
+    }
+   },
+   "QSVD-noQ": {
+    "90": {
+     "scienceqa": 84.09,
+     "seed": 75.06
+    },
+    "80": {
+     "scienceqa": 83.34,
+     "seed": 74.97
+    },
+    "70": {
+     "scienceqa": 82.4,
+     "seed": 72.75
+    },
+    "60": {
+     "scienceqa": 80.57,
+     "seed": 70.63
+    },
+    "50": {
+     "scienceqa": 76.38,
+     "seed": 65.3
+    }
+   },
+   "WSVD-noQ": {
+    "90": {
+     "scienceqa": 82.99,
+     "seed": 75.74
+    },
+    "80": {
+     "scienceqa": 81.9,
+     "seed": 75.27
+    },
+    "70": {
+     "scienceqa": 67.38,
+     "seed": 74.53
+    },
+    "60": {
+     "scienceqa": 49.68,
+     "seed": 72.96
+    },
+    "50": {
+     "scienceqa": 15.87,
+     "seed": 62.16
+    }
+   },
+   "LSVD-noQ": {
+    "90": {
+     "scienceqa": 85.23,
+     "seed": 76.22
+    },
+    "80": {
+     "scienceqa": 84.28,
+     "seed": 76.24
+    },
+    "70": {
+     "scienceqa": 83.74,
+     "seed": 75.96
+    },
+    "60": {
+     "scienceqa": 82.0,
+     "seed": 75.14
+    },
+    "50": {
+     "scienceqa": 75.41,
+     "seed": 69.95
+    }
+   }
+  },
+  "llava15_7b": {
+   "original": {
+    "scienceqa": 68.01,
+    "seed": 60.18
+   },
+   "SVD-LLM": {
+    "90": {
+     "scienceqa": 65.44,
+     "seed": 57.89
+    },
+    "80": {
+     "scienceqa": 63.71,
+     "seed": 57.5
+    },
+    "70": {
+     "scienceqa": 61.92,
+     "seed": 55.33
+    },
+    "60": {
+     "scienceqa": 57.41,
+     "seed": 54.64
+    },
+    "50": {
+     "scienceqa": 55.53,
+     "seed": 55.31
+    }
+   },
+   "QSVD-noQ": {
+    "90": {
+     "scienceqa": 67.72,
+     "seed": 59.84
+    },
+    "80": {
+     "scienceqa": 68.22,
+     "seed": 59.07
+    },
+    "70": {
+     "scienceqa": 67.08,
+     "seed": 59.78
+    },
+    "60": {
+     "scienceqa": 65.05,
+     "seed": 59.0
+    },
+    "50": {
+     "scienceqa": 62.37,
+     "seed": 58.23
+    }
+   },
+   "WSVD-noQ": {
+    "90": {
+     "scienceqa": 68.17,
+     "seed": 60.1
+    },
+    "80": {
+     "scienceqa": 67.72,
+     "seed": 60.17
+    },
+    "70": {
+     "scienceqa": 67.28,
+     "seed": 59.89
+    },
+    "60": {
+     "scienceqa": 65.89,
+     "seed": 60.18
+    },
+    "50": {
+     "scienceqa": 65.49,
+     "seed": 60.46
+    }
+   },
+   "LSVD-noQ": {
+    "90": {
+     "scienceqa": 68.12,
+     "seed": 60.14
+    },
+    "80": {
+     "scienceqa": 68.02,
+     "seed": 60.0
+    },
+    "70": {
+     "scienceqa": 67.03,
+     "seed": 60.55
+    },
+    "60": {
+     "scienceqa": 67.08,
+     "seed": 59.82
+    },
+    "50": {
+     "scienceqa": 66.73,
+     "seed": 60.6
+    }
+   }
+  },
+  "llavanext_7b": {
+   "original": {
+    "scienceqa": 69.6,
+    "seed": 69.02
+   },
+   "SVD-LLM": {
+    "90": {
+     "scienceqa": 68.27,
+     "seed": 68.5
+    },
+    "80": {
+     "scienceqa": 67.92,
+     "seed": 68.31
+    },
+    "70": {
+     "scienceqa": 66.58,
+     "seed": 67.65
+    },
+    "60": {
+     "scienceqa": 66.39,
+     "seed": 67.45
+    },
+    "50": {
+     "scienceqa": 65.54,
+     "seed": 66.28
+    }
+   },
+   "QSVD-noQ": {
+    "90": {
+     "scienceqa": 70.1,
+     "seed": 68.86
+    },
+    "80": {
+     "scienceqa": 69.16,
+     "seed": 68.95
+    },
+    "70": {
+     "scienceqa": 69.01,
+     "seed": 68.44
+    },
+    "60": {
+     "scienceqa": 68.27,
+     "seed": 67.98
+    },
+    "50": {
+     "scienceqa": 66.19,
+     "seed": 67.27
+    }
+   },
+   "WSVD-noQ": {
+    "90": {
+     "scienceqa": 69.81,
+     "seed": 69.18
+    },
+    "80": {
+     "scienceqa": 69.56,
+     "seed": 69.27
+    },
+    "70": {
+     "scienceqa": 69.36,
+     "seed": 69.15
+    },
+    "60": {
+     "scienceqa": 68.22,
+     "seed": 69.16
+    },
+    "50": {
+     "scienceqa": 67.87,
+     "seed": 68.59
+    }
+   },
+   "LSVD-noQ": {
+    "90": {
+     "scienceqa": 69.51,
+     "seed": 69.25
+    },
+    "80": {
+     "scienceqa": 69.81,
+     "seed": 69.29
+    },
+    "70": {
+     "scienceqa": 69.86,
+     "seed": 69.13
+    },
+    "60": {
+     "scienceqa": 69.86,
+     "seed": 69.34
+    },
+    "50": {
+     "scienceqa": 70.8,
+     "seed": 68.77
+    }
+   }
+  },
+  "llavanext_13b": {
+   "original": {
+    "scienceqa": 73.23,
+    "seed": 71.3
+   },
+   "SVD-LLM": {
+    "90": {
+     "scienceqa": 72.53,
+     "seed": 70.76
+    },
+    "80": {
+     "scienceqa": 72.24,
+     "seed": 70.63
+    },
+    "70": {
+     "scienceqa": 71.74,
+     "seed": 70.25
+    },
+    "60": {
+     "scienceqa": 71.15,
+     "seed": 69.96
+    },
+    "50": {
+     "scienceqa": 70.55,
+     "seed": 69.58
+    }
+   },
+   "QSVD-noQ": {
+    "90": {
+     "scienceqa": 71.94,
+     "seed": 71.23
+    },
+    "80": {
+     "scienceqa": 72.14,
+     "seed": 71.02
+    },
+    "70": {
+     "scienceqa": 71.74,
+     "seed": 71.06
+    },
+    "60": {
+     "scienceqa": 72.14,
+     "seed": 70.92
+    },
+    "50": {
+     "scienceqa": 71.79,
+     "seed": 70.4
+    }
+   },
+   "WSVD-noQ": {
+    "90": {
+     "scienceqa": 72.88,
+     "seed": 71.29
+    },
+    "80": {
+     "scienceqa": 72.98,
+     "seed": 71.17
+    },
+    "70": {
+     "scienceqa": 73.57,
+     "seed": 71.25
+    },
+    "60": {
+     "scienceqa": 73.48,
+     "seed": 70.95
+    },
+    "50": {
+     "scienceqa": 73.28,
+     "seed": 70.81
+    }
+   },
+   "LSVD-noQ": {
+    "90": {
+     "scienceqa": 73.13,
+     "seed": 71.39
+    },
+    "80": {
+     "scienceqa": 73.03,
+     "seed": 71.4
+    },
+    "70": {
+     "scienceqa": 73.38,
+     "seed": 71.33
+    },
+    "60": {
+     "scienceqa": 73.13,
+     "seed": 71.37
+    },
+    "50": {
+     "scienceqa": 73.67,
+     "seed": 71.25
+    }
+   }
+  }
+ }
+}

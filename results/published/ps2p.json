@@ -1,0 +1,316 @@
+{
+ "source": "Ps2P (arXiv:2612.32007v1), Tables 2 and 4; tokens: the mean number per layer",
+ "models": {
+  "LLaVA-1.5-7B": {
+   "Vanilla": {
+    "576": {
+     "gqa": 61.9,
+     "mmbench": 64.7,
+     "mme": 1862.0,
+     "vqav2": 78.5,
+     "textvqa": 58.2,
+     "pope": 85.9,
+     "scienceqa": 69.5,
+     "retention": 100.0
+    }
+   },
+   "FastV": {
+    "128": {
+     "gqa": 49.6,
+     "mmbench": 56.1,
+     "mme": 1490.0,
+     "vqav2": 61.8,
+     "textvqa": 50.6,
+     "pope": 59.6,
+     "scienceqa": 60.2,
+     "retention": 81.2
+    },
+    "64": {
+     "gqa": 46.1,
+     "mmbench": 48.0,
+     "mme": 1256.0,
+     "vqav2": 55.0,
+     "textvqa": 47.8,
+     "pope": 59.6,
+     "scienceqa": 51.1,
+     "retention": 73.0
+    },
+    "32": {
+     "gqa": 41.5,
+     "mmbench": 37.8,
+     "mme": 1090.0,
+     "vqav2": 43.4,
+     "textvqa": 42.5,
+     "pope": 32.5,
+     "scienceqa": 42.6,
+     "retention": 58.8
+    }
+   },
+   "PDrop": {
+    "128": {
+     "gqa": 56.0,
+     "mmbench": 61.1,
+     "mme": 1664.0,
+     "vqav2": 73.5,
+     "textvqa": 55.1,
+     "pope": 82.3,
+     "scienceqa": 69.9,
+     "retention": 94.1
+    },
+    "64": {
+     "gqa": 41.9,
+     "mmbench": 33.3,
+     "mme": 1092.0,
+     "vqav2": 57.3,
+     "textvqa": 45.9,
+     "pope": 55.9,
+     "scienceqa": 69.2,
+     "retention": 70.6
+    }
+   },
+   "SparseVLM": {
+    "128": {
+     "gqa": 56.0,
+     "mmbench": 60.0,
+     "mme": 1696.0,
+     "vqav2": 73.8,
+     "textvqa": 54.9,
+     "pope": 80.5,
+     "scienceqa": 67.1,
+     "retention": 93.3
+    },
+    "64": {
+     "gqa": 53.8,
+     "mmbench": 60.1,
+     "mme": 1589.0,
+     "vqav2": 68.2,
+     "textvqa": 53.4,
+     "pope": 77.5,
+     "scienceqa": 69.8,
+     "retention": 90.6
+    },
+    "32": {
+     "gqa": 48.3,
+     "mmbench": 51.4,
+     "mme": 1290.0,
+     "vqav2": 58.6,
+     "textvqa": 46.1,
+     "pope": 67.9,
+     "scienceqa": 57.3,
+     "retention": 77.4
+    }
+   },
+   "VisionZip": {
+    "128": {
+     "gqa": 57.6,
+     "mmbench": 62.0,
+     "mme": 1761.0,
+     "vqav2": 75.6,
+     "textvqa": 56.8,
+     "pope": 83.2,
+     "scienceqa": 68.9,
+     "retention": 96.2
+    },
+    "64": {
+     "gqa": 55.1,
+     "mmbench": 60.1,
+     "mme": 1690.0,
+     "vqav2": 72.4,
+     "textvqa": 55.5,
+     "pope": 77.0,
+     "scienceqa": 69.0,
+     "retention": 92.7
+    },
+    "32": {
+     "gqa": 51.8,
+     "mmbench": 57.7,
+     "mme": 1536.0,
+     "vqav2": 67.1,
+     "textvqa": 53.1,
+     "pope": 68.7,
+     "scienceqa": 68.8,
+     "retention": 87.3
+    }
+   },
+   "VisPruner": {
+    "128": {
+     "gqa": 58.2,
+     "mmbench": 62.7,
+     "mme": 1794.0,
+     "vqav2": 75.8,
+     "textvqa": 57.0,
+     "pope": 84.6,
+     "scienceqa": 69.1,
+     "retention": 97.1
+    },
+    "64": {
+     "gqa": 55.4,
+     "mmbench": 61.3,
+     "mme": 1689.0,
+     "vqav2": 72.7,
+     "textvqa": 55.8,
+     "pope": 80.4,
+     "scienceqa": 69.1,
+     "retention": 93.8
+    },
+    "32": {
+     "gqa": 52.2,
+     "mmbench": 58.4,
+     "mme": 1567.0,
+     "vqav2": 67.7,
+     "textvqa": 53.9,
+     "pope": 72.7,
+     "scienceqa": 69.2,
+     "retention": 88.8
+    }
+   },
+   "Nuwa": {
+    "128": {
+     "gqa": 60.2,
+     "mmbench": 63.4,
+     "mme": 1828.0,
+     "vqav2": 75.1,
+     "textvqa": 57.0,
+     "pope": 85.5,
+     "scienceqa": 67.8,
+     "retention": 97.7
+    },
+    "64": {
+     "gqa": 58.3,
+     "mmbench": 62.0,
+     "mme": 1706.0,
+     "vqav2": 72.8,
+     "textvqa": 54.9,
+     "pope": 83.0,
+     "scienceqa": 67.5,
+     "retention": 94.6
+    }
+   },
+   "Ps2P": {
+    "128": {
+     "gqa": 59.1,
+     "mmbench": 63.7,
+     "mme": 1815.0,
+     "vqav2": 75.7,
+     "textvqa": 57.2,
+     "pope": 86.7,
+     "scienceqa": 69.4,
+     "retention": 98.1
+    },
+    "64": {
+     "gqa": 58.3,
+     "mmbench": 62.5,
+     "mme": 1750.0,
+     "vqav2": 73.1,
+     "textvqa": 55.9,
+     "pope": 84.7,
+     "scienceqa": 68.1,
+     "retention": 95.8
+    },
+    "32": {
+     "gqa": 54.0,
+     "mmbench": 61.3,
+     "mme": 1693.0,
+     "vqav2": 69.4,
+     "textvqa": 52.5,
+     "pope": 83.4,
+     "scienceqa": 68.4,
+     "retention": 92.4
+    }
+   }
+  },
+  "LLaVA-NeXT-7B": {
+   "Vanilla": {
+    "2880": {
+     "gqa": 64.2,
+     "mmbench": 67.9,
+     "mme": 1846.0,
+     "textvqa": 61.3,
+     "pope": 86.3,
+     "scienceqa": 70.2,
+     "retention": 100.0
+    }
+   },
+   "SparseVLM": {
+    "320": {
+     "gqa": 57.7,
+     "mmbench": 63.2,
+     "mme": 1685.0,
+     "textvqa": 55.9,
+     "pope": 82.2,
+     "scienceqa": 67.3,
+     "retention": 92.8
+    },
+    "160": {
+     "gqa": 51.2,
+     "mmbench": 52.1,
+     "mme": 1542.0,
+     "textvqa": 46.4,
+     "pope": 72.7,
+     "scienceqa": 67.5,
+     "retention": 82.7
+    }
+   },
+   "VisionZip": {
+    "320": {
+     "gqa": 59.2,
+     "mmbench": 63.1,
+     "mme": 1702.0,
+     "textvqa": 58.9,
+     "pope": 82.1,
+     "scienceqa": 67.3,
+     "retention": 94.1
+    },
+    "160": {
+     "gqa": 55.5,
+     "mmbench": 60.1,
+     "mme": 1628.0,
+     "textvqa": 56.2,
+     "pope": 74.8,
+     "scienceqa": 68.3,
+     "retention": 89.8
+    }
+   },
+   "Nuwa": {
+    "320": {
+     "gqa": 62.3,
+     "mmbench": 63.2,
+     "mme": 1813.0,
+     "textvqa": 58.5,
+     "pope": 86.0,
+     "scienceqa": 68.2,
+     "retention": 96.8
+    },
+    "160": {
+     "gqa": 60.0,
+     "mmbench": 60.4,
+     "mme": 1684.0,
+     "textvqa": 56.3,
+     "pope": 83.0,
+     "scienceqa": 67.5,
+     "retention": 93.0
+    }
+   },
+   "Ps2P": {
+    "320": {
+     "gqa": 60.1,
+     "mmbench": 67.4,
+     "mme": 1820.0,
+     "textvqa": 59.2,
+     "pope": 84.2,
+     "scienceqa": 68.3,
+     "retention": 97.2
+    },
+    "160": {
+     "gqa": 57.3,
+     "mmbench": 65.5,
+     "mme": 1719.0,
+     "textvqa": 55.1,
+     "pope": 80.3,
+     "scienceqa": 68.5,
+     "retention": 93.2
+    }
+   }
+  }
+ }
+}

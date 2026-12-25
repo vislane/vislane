@@ -1,0 +1,205 @@
+{
+ "source": "ShortV (arXiv:2504.00502v2, ICCV 2025), Table 1",
+ "models": {
+  "LLaVA-1.5-7B": {
+   "Vanilla": {
+    "tflops": 8.5,
+    "ratio": 100.0,
+    "vqav2": 76.5,
+    "gqa": 61.9,
+    "seed": 66.1,
+    "mmmu": 36.3,
+    "mme_perception": 1510.7,
+    "mmbench": 64.1,
+    "mmstar": 33.7,
+    "flickr": 74.9
+   },
+   "FastV": {
+    "tflops": 4.9,
+    "ratio": 58.0,
+    "vqav2": 73.5,
+    "gqa": 60.2,
+    "seed": 65.4,
+    "mmmu": 35.8,
+    "mme_perception": 1475.6,
+    "mmbench": 64.3,
+    "mmstar": 32.4,
+    "flickr": 67.5
+   },
+   "VTW": {
+    "tflops": 4.7,
+    "ratio": 55.0,
+    "vqav2": 66.3,
+    "gqa": 55.1,
+    "seed": 66.2,
+    "mmmu": 36.1,
+    "mme_perception": 1497.0,
+    "mmbench": 64.0,
+    "mmstar": 32.8,
+    "flickr": 44.5
+   },
+   "ShortV": {
+    "tflops": 4.7,
+    "ratio": 55.0,
+    "vqav2": 75.7,
+    "gqa": 60.9,
+    "seed": 66.2,
+    "mmmu": 36.2,
+    "mme_perception": 1503.1,
+    "mmbench": 64.8,
+    "mmstar": 33.3,
+    "flickr": 71.3
+   }
+  },
+  "LLaVA-1.5-13B": {
+   "Vanilla": {
+    "tflops": 16.6,
+    "ratio": 100.0,
+    "vqav2": 78.0,
+    "gqa": 63.3,
+    "seed": 68.2,
+    "mmmu": 35.4,
+    "mme_perception": 1531.3,
+    "mmbench": 68.9,
+    "mmstar": 36.1,
+    "flickr": 79.6
+   },
+   "FastV": {
+    "tflops": 9.4,
+    "ratio": 57.0,
+    "vqav2": 76.7,
+    "gqa": 59.4,
+    "seed": 67.8,
+    "mmmu": 34.6,
+    "mme_perception": 1506.6,
+    "mmbench": 68.3,
+    "mmstar": 35.9,
+    "flickr": 73.4
+   },
+   "VTW": {
+    "tflops": 9.1,
+    "ratio": 55.0,
+    "vqav2": 75.3,
+    "gqa": 60.6,
+    "seed": 68.2,
+    "mmmu": 34.9,
+    "mme_perception": 1533.0,
+    "mmbench": 68.5,
+    "mmstar": 36.1,
+    "flickr": 65.9
+   },
+   "ShortV": {
+    "tflops": 9.1,
+    "ratio": 55.0,
+    "vqav2": 77.2,
+    "gqa": 62.0,
+    "seed": 68.0,
+    "mmmu": 35.8,
+    "mme_perception": 1535.9,
+    "mmbench": 68.6,
+    "mmstar": 37.1,
+    "flickr": 76.4
+   }
+  },
+  "LLaVA-NeXT-7B": {
+   "Vanilla": {
+    "tflops": 42.7,
+    "ratio": 100.0,
+    "vqav2": 80.0,
+    "gqa": 64.1,
+    "seed": 70.2,
+    "mmmu": 36.4,
+    "mme_perception": 1519.0,
+    "mmbench": 67.1,
+    "mmstar": 37.1,
+    "flickr": 69.7
+   },
+   "FastV": {
+    "tflops": 22.0,
+    "ratio": 52.0,
+    "vqav2": 79.5,
+    "gqa": 63.0,
+    "seed": 69.6,
+    "mmmu": 35.1,
+    "mme_perception": 1482.0,
+    "mmbench": 66.3,
+    "mmstar": 36.5,
+    "flickr": 66.7
+   },
+   "VTW": {
+    "tflops": 21.8,
+    "ratio": 51.0,
+    "vqav2": 75.6,
+    "gqa": 55.8,
+    "seed": 70.2,
+    "mmmu": 35.7,
+    "mme_perception": 1518.2,
+    "mmbench": 67.1,
+    "mmstar": 37.6,
+    "flickr": 38.4
+   },
+   "ShortV": {
+    "tflops": 21.6,
+    "ratio": 51.0,
+    "vqav2": 78.8,
+    "gqa": 63.4,
+    "seed": 70.4,
+    "mmmu": 36.0,
+    "mme_perception": 1525.1,
+    "mmbench": 67.2,
+    "mmstar": 37.8,
+    "flickr": 65.7
+   }
+  },
+  "LLaVA-NeXT-13B": {
+   "Vanilla": {
+    "tflops": 81.8,
+    "ratio": 100.0,
+    "vqav2": 80.9,
+    "gqa": 65.7,
+    "seed": 71.9,
+    "mmmu": 35.9,
+    "mme_perception": 1570.0,
+    "mmbench": 69.3,
+    "mmstar": 39.9,
+    "flickr": 66.7
+   },
+   "FastV": {
+    "tflops": 42.1,
+    "ratio": 51.0,
+    "vqav2": 76.8,
+    "gqa": 62.9,
+    "seed": 71.5,
+    "mmmu": 35.9,
+    "mme_perception": 1546.4,
+    "mmbench": 68.5,
+    "mmstar": 39.6,
+    "flickr": 66.0
+   },
+   "VTW": {
+    "tflops": 41.7,
+    "ratio": 51.0,
+    "vqav2": 77.0,
+    "gqa": 61.5,
+    "seed": 71.8,
+    "mmmu": 34.8,
+    "mme_perception": 1569.4,
+    "mmbench": 69.1,
+    "mmstar": 39.8,
+    "flickr": 56.6
+   },
+   "ShortV": {
+    "tflops": 41.0,
+    "ratio": 50.0,
+    "vqav2": 79.7,
+    "gqa": 63.6,
+    "seed": 71.8,
+    "mmmu": 36.2,
+    "mme_perception": 1553.0,
+    "mmbench": 70.2,
+    "mmstar": 39.9,
+    "flickr": 67.5
+   }
+  }
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "model": "llava15_7b",
+ "calib": "out/calib/llava15_7b-general-s0",
+ "variants": {
+  "0.15:isotropic": {
+   "share": 0.14957169211148894,
+   "predicted_loss": 0.000925756238850766,
+   "stored": 0.22821875063248867,
+   "widths": [
+    0.05,
+    0.15,
+    0.3,
+    0.5
+   ]
+  },
+  "0.05:isotropic": {
+   "share": 0.04999873588465507,
+   "predicted_loss": 0.0024998338713733267,
+   "stored": 0.17924997596543069,
+   "widths": [
+    0.05,
+    0.15,
+    0.3,
+    0.5
+   ]
+  }
+ },
+ "tasks": {
+  "gqa": {
+   "prompts": 500,
+   "tokens": 2.394,
+   "variants": {
+    "0.15:isotropic": {
+     "kl": 0.0065420866,
+     "kl_se": 0.000643332398398273,
+     "kl_median": 0.001133,
+     "same": 95.0,
+     "same_token": 97.91144527986633
+    },
+    "0.05:isotropic": {
+     "kl": 0.03406238733333333,
+     "kl_se": 0.002980890753019809,
+     "kl_median": 0.00962,
+     "same": 89.6,
+     "same_token": 95.65580618212198
+    }
+   }
+  },
+  "pope": {
+   "prompts": 500,
+   "tokens": 2.0,
+   "variants": {
+    "0.15:isotropic": {
+     "kl": 0.001269458,
+     "kl_se": 0.000254689656823865,
+     "kl_median": 5.2e-05,
+     "same": 99.2,
+     "same_token": 99.6
+    },
+    "0.05:isotropic": {
+     "kl": 0.014454765999999999,
+     "kl_se": 0.0023930268206447535,
+     "kl_median": 0.000725,
+     "same": 94.2,
+     "same_token": 97.1
+    }
+   }
+  },
+  "mme": {
+   "prompts": 500,
+   "tokens": 2.0,
+   "variants": {
+    "0.15:isotropic": {
+     "kl": 0.001174935,
+     "kl_se": 0.00010230630847635016,
+     "kl_median": 0.000297,
+     "same": 98.8,
+     "same_token": 99.4
+    },
+    "0.05:isotropic": {
+     "kl": 0.014473969,
+     "kl_se": 0.001432679378359104,
+     "kl_median": 0.0047645000000000005,
+     "same": 91.8,
+     "same_token": 95.9
+    }
+   }
+  },
+  "mmbench": {
+   "prompts": 500,
+   "tokens": 2.0,
+   "variants": {
+    "0.15:isotropic": {
+     "kl": 0.003180216,
+     "kl_se": 0.0007273176530440788,
+     "kl_median": 0.000185,
+     "same": 97.0,
+     "same_token": 98.5
+    },
+    "0.05:isotropic": {
+     "kl": 0.034845852000000004,
+     "kl_se": 0.0052103883190240475,
+     "kl_median": 0.001655,
+     "same": 91.0,
+     "same_token": 95.5
+    }
+   }
+  },
+  "scienceqa": {
+   "prompts": 500,
+   "tokens": 2.0,
+   "variants": {
+    "0.15:isotropic": {
+     "kl": 0.0035523639999999997,
+     "kl_se": 0.0005790530419865487,
+     "kl_median": 0.0002545,
+     "same": 96.4,
+     "same_token": 98.2
+    },
+    "0.05:isotropic": {
+     "kl": 0.034296518,
+     "kl_se": 0.00498458104058241,
+     "kl_median": 0.0021465,
+     "same": 89.8,
+     "same_token": 94.9
+    }
+   }
+  },
+  "textvqa": {
+   "prompts": 500,
+   "tokens": 4.106,
+   "variants": {
+    "0.15:isotropic": {
+     "kl": 0.008014514828535354,
+     "kl_se": 0.0006704697640826637,
+     "kl_median": 0.0032612,
+     "same": 93.8,
+     "same_token": 98.34388699464199
+    },
+    "0.05:isotropic": {
+     "kl": 0.058151496559848484,
+     "kl_se": 0.0038340423868591968,
+     "kl_median": 0.02701725,
+     "same": 77.8,
+     "same_token": 93.71651242084754
+    }
+   }
+  }
+ }
+}

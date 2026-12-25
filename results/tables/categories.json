@@ -1,0 +1,762 @@
+{
+ "ada-dense-llavanext_13b": {
+  "Instance Attributes": [
+   4649,
+   3467
+  ],
+  "Scene Understanding": [
+   3158,
+   2429
+  ],
+  "Instances Counting": [
+   2447,
+   1538
+  ],
+  "Instance Identity": [
+   1831,
+   1362
+  ],
+  "Instance Location": [
+   978,
+   632
+  ],
+  "Spatial Relation": [
+   657,
+   367
+  ],
+  "Visual Reasoning": [
+   331,
+   255
+  ],
+  "Instance Interaction": [
+   97,
+   70
+  ],
+  "Text Understanding": [
+   84,
+   35
+  ]
+ },
+ "ada-dense-qwen2vl_7b": {
+  "Instance Attributes": [
+   4649,
+   3648
+  ],
+  "Scene Understanding": [
+   3158,
+   2514
+  ],
+  "Instances Counting": [
+   2447,
+   1738
+  ],
+  "Instance Identity": [
+   1831,
+   1455
+  ],
+  "Instance Location": [
+   978,
+   703
+  ],
+  "Spatial Relation": [
+   657,
+   406
+  ],
+  "Visual Reasoning": [
+   331,
+   264
+  ],
+  "Instance Interaction": [
+   97,
+   69
+  ],
+  "Text Understanding": [
+   84,
+   62
+  ]
+ },
+ "ada-llavanext_13b-science-s0-0.05": {
+  "Instance Attributes": [
+   4649,
+   3413
+  ],
+  "Scene Understanding": [
+   3158,
+   2399
+  ],
+  "Instances Counting": [
+   2447,
+   1494
+  ],
+  "Instance Identity": [
+   1831,
+   1340
+  ],
+  "Instance Location": [
+   978,
+   621
+  ],
+  "Spatial Relation": [
+   657,
+   368
+  ],
+  "Visual Reasoning": [
+   331,
+   251
+  ],
+  "Instance Interaction": [
+   97,
+   70
+  ],
+  "Text Understanding": [
+   84,
+   34
+  ]
+ },
+ "ada-llavanext_13b-science-s0-0.15": {
+  "Instance Attributes": [
+   4649,
+   3467
+  ],
+  "Scene Understanding": [
+   3158,
+   2424
+  ],
+  "Instances Counting": [
+   2447,
+   1527
+  ],
+  "Instance Identity": [
+   1831,
+   1359
+  ],
+  "Instance Location": [
+   978,
+   638
+  ],
+  "Spatial Relation": [
+   657,
+   364
+  ],
+  "Visual Reasoning": [
+   331,
+   254
+  ],
+  "Instance Interaction": [
+   97,
+   72
+  ],
+  "Text Understanding": [
+   84,
+   35
+  ]
+ },
+ "ada-llavanext_13b-science-s0-0.25": {
+  "Instance Attributes": [
+   4649,
+   3466
+  ],
+  "Scene Understanding": [
+   3158,
+   2439
+  ],
+  "Instances Counting": [
+   2447,
+   1535
+  ],
+  "Instance Identity": [
+   1831,
+   1358
+  ],
+  "Instance Location": [
+   978,
+   634
+  ],
+  "Spatial Relation": [
+   657,
+   369
+  ],
+  "Visual Reasoning": [
+   331,
+   252
+  ],
+  "Instance Interaction": [
+   97,
+   71
+  ],
+  "Text Understanding": [
+   84,
+   35
+  ]
+ },
+ "ada-qwen2vl_7b-science-s0-0.05": {
+  "Instance Attributes": [
+   4649,
+   3511
+  ],
+  "Scene Understanding": [
+   3158,
+   2482
+  ],
+  "Instances Counting": [
+   2447,
+   1585
+  ],
+  "Instance Identity": [
+   1831,
+   1393
+  ],
+  "Instance Location": [
+   978,
+   656
+  ],
+  "Spatial Relation": [
+   657,
+   387
+  ],
+  "Visual Reasoning": [
+   331,
+   245
+  ],
+  "Instance Interaction": [
+   97,
+   67
+  ],
+  "Text Understanding": [
+   84,
+   60
+  ]
+ },
+ "ada-qwen2vl_7b-science-s0-0.15": {
+  "Instance Attributes": [
+   4649,
+   3583
+  ],
+  "Scene Understanding": [
+   3158,
+   2500
+  ],
+  "Instances Counting": [
+   2447,
+   1662
+  ],
+  "Instance Identity": [
+   1831,
+   1431
+  ],
+  "Instance Location": [
+   978,
+   686
+  ],
+  "Spatial Relation": [
+   657,
+   399
+  ],
+  "Visual Reasoning": [
+   331,
+   259
+  ],
+  "Instance Interaction": [
+   97,
+   68
+  ],
+  "Text Understanding": [
+   84,
+   62
+  ]
+ },
+ "ada-qwen2vl_7b-science-s0-0.25": {
+  "Instance Attributes": [
+   4649,
+   3624
+  ],
+  "Scene Understanding": [
+   3158,
+   2522
+  ],
+  "Instances Counting": [
+   2447,
+   1718
+  ],
+  "Instance Identity": [
+   1831,
+   1444
+  ],
+  "Instance Location": [
+   978,
+   704
+  ],
+  "Spatial Relation": [
+   657,
+   406
+  ],
+  "Visual Reasoning": [
+   331,
+   262
+  ],
+  "Instance Interaction": [
+   97,
+   67
+  ],
+  "Text Understanding": [
+   84,
+   63
+  ]
+ },
+ "cpu-dense-llava15_7b": {
+  "Instance Attributes": [
+   4649,
+   3098
+  ],
+  "Scene Understanding": [
+   3158,
+   2309
+  ],
+  "Instances Counting": [
+   2447,
+   674
+  ],
+  "Instance Identity": [
+   1831,
+   1216
+  ],
+  "Instance Location": [
+   978,
+   564
+  ],
+  "Spatial Relation": [
+   657,
+   334
+  ],
+  "Visual Reasoning": [
+   331,
+   255
+  ],
+  "Instance Interaction": [
+   97,
+   68
+  ],
+  "Text Understanding": [
+   84,
+   38
+  ]
+ },
+ "cpu-dense-llavanext_7b": {
+  "Instance Attributes": [
+   4649,
+   3372
+  ],
+  "Scene Understanding": [
+   3158,
+   2355
+  ],
+  "Instances Counting": [
+   2447,
+   1513
+  ],
+  "Instance Identity": [
+   1831,
+   1321
+  ],
+  "Instance Location": [
+   978,
+   596
+  ],
+  "Spatial Relation": [
+   657,
+   341
+  ],
+  "Visual Reasoning": [
+   331,
+   252
+  ],
+  "Instance Interaction": [
+   97,
+   65
+  ],
+  "Text Understanding": [
+   84,
+   32
+  ]
+ },
+ "cpu-llava15_7b-science-s0-0.05": {
+  "Instance Attributes": [
+   4649,
+   2991
+  ],
+  "Scene Understanding": [
+   3158,
+   2302
+  ],
+  "Instances Counting": [
+   2447,
+   617
+  ],
+  "Instance Identity": [
+   1831,
+   1193
+  ],
+  "Instance Location": [
+   978,
+   540
+  ],
+  "Spatial Relation": [
+   657,
+   310
+  ],
+  "Visual Reasoning": [
+   331,
+   247
+  ],
+  "Instance Interaction": [
+   97,
+   66
+  ],
+  "Text Understanding": [
+   84,
+   34
+  ]
+ },
+ "cpu-llava15_7b-science-s0-0.15": {
+  "Instance Attributes": [
+   4649,
+   3057
+  ],
+  "Scene Understanding": [
+   3158,
+   2311
+  ],
+  "Instances Counting": [
+   2447,
+   644
+  ],
+  "Instance Identity": [
+   1831,
+   1199
+  ],
+  "Instance Location": [
+   978,
+   567
+  ],
+  "Spatial Relation": [
+   657,
+   328
+  ],
+  "Visual Reasoning": [
+   331,
+   253
+  ],
+  "Instance Interaction": [
+   97,
+   66
+  ],
+  "Text Understanding": [
+   84,
+   38
+  ]
+ },
+ "cpu-llava15_7b-science-s0-0.25": {
+  "Instance Attributes": [
+   4649,
+   3089
+  ],
+  "Scene Understanding": [
+   3158,
+   2307
+  ],
+  "Instances Counting": [
+   2447,
+   660
+  ],
+  "Instance Identity": [
+   1831,
+   1216
+  ],
+  "Instance Location": [
+   978,
+   565
+  ],
+  "Spatial Relation": [
+   657,
+   327
+  ],
+  "Visual Reasoning": [
+   331,
+   255
+  ],
+  "Instance Interaction": [
+   97,
+   68
+  ],
+  "Text Understanding": [
+   84,
+   37
+  ]
+ },
+ "cpu-llavanext_7b-science-s0-0.05": {
+  "Instance Attributes": [
+   4649,
+   3325
+  ],
+  "Scene Understanding": [
+   3158,
+   2338
+  ],
+  "Instances Counting": [
+   2447,
+   1463
+  ],
+  "Instance Identity": [
+   1831,
+   1284
+  ],
+  "Instance Location": [
+   978,
+   577
+  ],
+  "Spatial Relation": [
+   657,
+   324
+  ],
+  "Visual Reasoning": [
+   331,
+   245
+  ],
+  "Instance Interaction": [
+   97,
+   64
+  ],
+  "Text Understanding": [
+   84,
+   29
+  ]
+ },
+ "cpu-llavanext_7b-science-s0-0.15": {
+  "Instance Attributes": [
+   4649,
+   3368
+  ],
+  "Scene Understanding": [
+   3158,
+   2357
+  ],
+  "Instances Counting": [
+   2447,
+   1505
+  ],
+  "Instance Identity": [
+   1831,
+   1308
+  ],
+  "Instance Location": [
+   978,
+   602
+  ],
+  "Spatial Relation": [
+   657,
+   344
+  ],
+  "Visual Reasoning": [
+   331,
+   253
+  ],
+  "Instance Interaction": [
+   97,
+   66
+  ],
+  "Text Understanding": [
+   84,
+   32
+  ]
+ },
+ "cpu-llavanext_7b-science-s0-0.25": {
+  "Instance Attributes": [
+   4649,
+   3381
+  ],
+  "Scene Understanding": [
+   3158,
+   2361
+  ],
+  "Instances Counting": [
+   2447,
+   1515
+  ],
+  "Instance Identity": [
+   1831,
+   1316
+  ],
+  "Instance Location": [
+   978,
+   598
+  ],
+  "Spatial Relation": [
+   657,
+   346
+  ],
+  "Visual Reasoning": [
+   331,
+   253
+  ],
+  "Instance Interaction": [
+   97,
+   66
+  ],
+  "Text Understanding": [
+   84,
+   32
+  ]
+ },
+ "gpu-dense-smolvlm": {
+  "Instance Attributes": [
+   4649,
+   3339
+  ],
+  "Scene Understanding": [
+   3158,
+   2382
+  ],
+  "Instances Counting": [
+   2447,
+   1514
+  ],
+  "Instance Identity": [
+   1831,
+   1339
+  ],
+  "Instance Location": [
+   978,
+   526
+  ],
+  "Spatial Relation": [
+   657,
+   293
+  ],
+  "Visual Reasoning": [
+   331,
+   242
+  ],
+  "Instance Interaction": [
+   97,
+   65
+  ],
+  "Text Understanding": [
+   84,
+   39
+  ]
+ },
+ "gpu-smolvlm-science-s0-0.05": {
+  "Instance Attributes": [
+   4649,
+   3229
+  ],
+  "Scene Understanding": [
+   3158,
+   2330
+  ],
+  "Instances Counting": [
+   2447,
+   1473
+  ],
+  "Instance Identity": [
+   1831,
+   1326
+  ],
+  "Instance Location": [
+   978,
+   523
+  ],
+  "Spatial Relation": [
+   657,
+   286
+  ],
+  "Visual Reasoning": [
+   331,
+   236
+  ],
+  "Instance Interaction": [
+   97,
+   65
+  ],
+  "Text Understanding": [
+   84,
+   46
+  ]
+ },
+ "gpu-smolvlm-science-s0-0.15": {
+  "Instance Attributes": [
+   4649,
+   3297
+  ],
+  "Scene Understanding": [
+   3158,
+   2379
+  ],
+  "Instances Counting": [
+   2447,
+   1504
+  ],
+  "Instance Identity": [
+   1831,
+   1330
+  ],
+  "Instance Location": [
+   978,
+   516
+  ],
+  "Spatial Relation": [
+   657,
+   292
+  ],
+  "Visual Reasoning": [
+   331,
+   244
+  ],
+  "Instance Interaction": [
+   97,
+   66
+  ],
+  "Text Understanding": [
+   84,
+   37
+  ]
+ },
+ "gpu-smolvlm-science-s0-0.25": {
+  "Instance Attributes": [
+   4649,
+   3330
+  ],
+  "Scene Understanding": [
+   3158,
+   2382
+  ],
+  "Instances Counting": [
+   2447,
+   1507
+  ],
+  "Instance Identity": [
+   1831,
+   1331
+  ],
+  "Instance Location": [
+   978,
+   519
+  ],
+  "Spatial Relation": [
+   657,
+   291
+  ],
+  "Visual Reasoning": [
+   331,
+   244
+  ],
+  "Instance Interaction": [
+   97,
+   67
+  ],
+  "Text Understanding": [
+   84,
+   36
+  ]
+ }
+}
